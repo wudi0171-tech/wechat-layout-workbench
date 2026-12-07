@@ -1,0 +1,39 @@
+{
+  "name": "wechat-layout-workbench",
+  "version": "1.0.0",
+  "description": "Zero-dependency local layout workbench & 61-component library for WeChat Official Accounts and Xiaohongshu (Node.js 24+ native ESM, isomorphic browser + CLI engine, compatibility linter).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wudi0171-tech/wechat-layout-workbench.git"
+  },
+  "homepage": "https://github.com/wudi0171-tech/wechat-layout-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/wudi0171-tech/wechat-layout-workbench/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "bin": {
+    "wechat-layout": "./app/cli.mjs"
+  },
+  "scripts": {
+    "start": "node launcher.mjs",
+    "server": "node app/server.mjs",
+    "preview": "node app/preview-server.mjs --lan",
+    "cli": "node app/cli.mjs",
+    "test": "node --test \"app/tests/**/*.test.mjs\""
+  },
+  "keywords": [
+    "wechat",
+    "xiaohongshu",
+    "markdown",
+    "layout",
+    "component-library",
+    "workbench",
+    "zero-dependency",
+    "esm",
+    "cli"
+  ]
+}

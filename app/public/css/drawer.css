@@ -1,0 +1,314 @@
+/* ==========================================================================
+   视图 3：一键排版工作室（左右双栏）
+   ========================================================================== */
+
+.af-layout {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(360px, 456px) minmax(0, 1fr);
+  padding: var(--sp-4);
+  gap: var(--sp-4);
+}
+
+.af-editor-panel,
+.af-preview-panel {
+  background-color: var(--c-panel-bg);
+  -webkit-backdrop-filter: blur(var(--c-glass-blur, 20px)) saturate(140%);
+  backdrop-filter: blur(var(--c-glass-blur, 20px)) saturate(140%);
+  border: 1px solid var(--c-glass-edge);
+  border-radius: 22px;
+  box-shadow: var(--shadow-panel);
+}
+
+.af-editor-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--sp-4) var(--sp-4) 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.af-textarea {
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+.af-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--ui-hairline-soft);
+}
+
+.af-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+
+.af-section-label {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--c-text);
+}
+
+.af-style-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.af-style-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 4px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  background-color: var(--ui-fill);
+  white-space: normal;
+  transition:
+    border-color 150ms var(--ease-apple),
+    background-color 150ms var(--ease-apple),
+    box-shadow 150ms var(--ease-apple);
+}
+
+.af-style-card:hover {
+  background-color: var(--ui-fill-hover);
+  border-color: var(--c-line);
+}
+
+.af-style-card.is-active {
+  background-color: var(--accent-soft);
+  border-color: var(--accent-border);
+  box-shadow: none;
+}
+
+.af-style-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.af-style-swatch {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  flex-shrink: 0;
+}
+
+.af-style-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--c-text);
+}
+
+.af-style-card.is-active .af-style-name {
+  color: var(--accent-ink);
+}
+
+.af-style-desc {
+  font-size: 12px;
+  color: var(--c-text-2);
+  line-height: 1.45;
+}
+
+.af-options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px var(--sp-3);
+}
+
+.af-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--c-text);
+  cursor: pointer;
+  user-select: none;
+}
+
+.af-check input[type="checkbox"] {
+  accent-color: var(--accent);
+  margin: 0;
+}
+
+.af-color-row {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.af-color-row > label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--c-text-2);
+}
+
+.af-editor-foot {
+  padding: 12px var(--sp-4) 14px;
+  border-top: 1px solid var(--ui-hairline-soft);
+  background-color: var(--c-panel-head-bg);
+  flex-shrink: 0;
+}
+
+.af-generate-btn {
+  width: 100%;
+  height: 38px;
+  border-radius: var(--r-pill);
+  font-size: 13.5px;
+}
+
+.af-preview-panel .preview-scroll {
+  flex: 1;
+  min-height: 0;
+}
+
+.af-preview-block {
+  cursor: default;
+}
+
+.af-preview-block:hover {
+  border-color: transparent;
+  background-color: transparent;
+}
+
+
+.af-textarea {
+  padding-bottom: 16px;
+}
+
+/* ── 十轮修正：af 勾选与主按钮降饱和 / 状态徽章圆点 / 宽屏再平衡 ── */
+
+.af-check input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 15px;
+  height: 15px;
+  border: 1.5px solid var(--ui-hairline-hover);
+  border-radius: 4px;
+  background-color: var(--ui-surface);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.af-check input[type="checkbox"]:checked {
+  border-color: var(--c-accent);
+  background-color: var(--c-accent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2 5 8.7 9.5 3.6' fill='none' stroke='%23ffffff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-size: 11px 11px;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.af-generate-btn {
+  font-weight: 600;
+}
+
+
+/* 导入抽屉：铺满视口，复用原一键排版的两栏布局 */
+.import-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 40; /* 低于确认弹窗（60）、功能面板（50）与 toast（80） */
+  display: flex;
+  flex-direction: column;
+  background-color: var(--c-bg);
+  background-image: var(--c-bg-mesh);
+  color: var(--c-text);
+  animation: view-enter 200ms var(--ease-apple, ease) both;
+}
+.import-drawer[hidden] {
+  display: none;
+}
+.import-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3, 12px);
+  padding: 14px 20px 2px;
+}
+.import-drawer-head .panel-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+.import-drawer-sub {
+  margin: 3px 0 0;
+  font-size: 12.5px;
+  color: var(--c-text-2);
+}
+.import-drawer .af-layout {
+  flex: 1;
+  min-height: 0;
+}
+.af-preview-panel .canvas-toolbar {
+  height: auto;
+  min-height: 48px;
+  padding: 8px 16px;
+  flex-wrap: wrap;
+  row-gap: 8px;
+}
+.af-preview-panel .canvas-meta {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+@media (max-width: 980px) {
+  .import-drawer .af-layout {
+    grid-template-columns: minmax(0, 1fr);
+    overflow: auto;
+    padding: 12px;
+    gap: 12px;
+  }
+  .af-editor-panel,
+  .af-preview-panel {
+    min-height: 0;
+    overflow: visible;
+  }
+  .af-preview-panel .canvas-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 10px 12px;
+  }
+  .af-preview-panel .canvas-toolbar-actions {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}
+
+@media (max-width: 720px) {
+  .import-drawer-head {
+    padding: 12px 14px 0;
+  }
+  .af-textarea {
+    min-height: 120px;
+  }
+  .af-options-grid {
+    grid-template-columns: 1fr;
+  }
+  .import-drawer input,
+  .import-drawer select,
+  .import-drawer textarea {
+    min-height: 38px;
+    font-size: 16px;
+  }
+}
+
+
+/* 导入抽屉铺满视口时必须盖住顶栏（topbar z-index 20）；关闭后恢复视图层级 */
+.app-views:has(#import-drawer:not([hidden])) {
+  z-index: calc(var(--z-drawer) + 1);
+}

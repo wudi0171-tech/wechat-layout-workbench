@@ -1,0 +1,3248 @@
+[
+  {
+    "id": "armwq3ycw9dln8",
+    "title": "在日常的缝隙里，把文字排成喜欢的样子",
+    "mode": "wechat",
+    "templateId": "travel-journal",
+    "blocks": [
+      {
+        "uid": "blk_396f724d",
+        "componentId": "title-card",
+        "params": {
+          "kicker": "TRAVELOGUE · 风物旅记",
+          "title": "在日常的缝隙里，把文字排成喜欢的样子",
+          "subtitle": "",
+          "author": "文 / 排版工作台",
+          "accentColor": "#287a72",
+          "bgColor": "#f4f8f6",
+          "borderColor": "#cbe0dc",
+          "titleColor": "#1f3634",
+          "textColor": "#668480",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "radius": 10,
+          "bgImage": "",
+          "bgHeight": 260,
+          "bgScrim": 0.62
+        }
+      },
+      {
+        "uid": "blk_c04c6f4c",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "很多值得记住的瞬间，往往发生在一天的边缘。煮水等待沸腾的三分钟、傍晚阳台斜进来的半格光影，或者翻旧书时掉出来的一张车票。",
+          "fontSize": 15,
+          "align": "left",
+          "textColor": "#324442",
+          "highlight": "line",
+          "highlightColor": "#8C6239"
+        }
+      },
+      {
+        "uid": "blk_0c9cd462",
+        "componentId": "section-heading",
+        "params": {
+          "index": "01",
+          "sublabel": "PART 01",
+          "title": "把注意力还给手边的事",
+          "accentColor": "#287a72",
+          "bgColor": "#ffffff",
+          "titleColor": "#1d1d1f",
+          "lineColor": "#cbe0dc",
+          "mutedColor": "#668480",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "padY": 4,
+          "padX": 0
+        }
+      },
+      {
+        "uid": "blk_2739dbc3",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "我们常常急着把一件事做完，却很少认真看它正在发生的样子。如果每天留出十五分钟不做任何计划，只是去洗一只杯子、整理桌角，节奏就会慢慢回到自己手里。",
+          "fontSize": 15,
+          "align": "left",
+          "textColor": "#324442",
+          "highlight": "line",
+          "highlightColor": "#8C6239"
+        }
+      },
+      {
+        "uid": "blk_2fbbb29c",
+        "componentId": "quote-highlight",
+        "params": {
+          "quote": "生活不是用来赶路的清单，而是允许自己停下来看清微光的瞬间。",
+          "source": "—— 《日常手帖》",
+          "accentColor": "#287a72",
+          "bgColor": "#f4f8f6",
+          "borderColor": "#cbe0dc",
+          "quoteColor": "#1f3634",
+          "sourceColor": "#668480",
+          "align": "center",
+          "bgImage": "",
+          "bgHeight": 220,
+          "bgScrim": 0.6
+        }
+      },
+      {
+        "uid": "blk_8ce2b708",
+        "componentId": "section-heading",
+        "params": {
+          "index": "02",
+          "sublabel": "PART 02",
+          "title": "给长文字留出呼吸的缝隙",
+          "accentColor": "#287a72",
+          "bgColor": "#ffffff",
+          "titleColor": "#1d1d1f",
+          "lineColor": "#cbe0dc",
+          "mutedColor": "#668480",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "padY": 4,
+          "padX": 0
+        }
+      },
+      {
+        "uid": "blk_4425f500",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "排版也是如此，把长段落拆成三到四行一组，每隔两段留出一次视觉停顿。克制的留白和舒适的行距，能让文字自己说话。",
+          "fontSize": 15,
+          "align": "left",
+          "textColor": "#324442",
+          "highlight": "line",
+          "highlightColor": "#8C6239"
+        }
+      },
+      {
+        "uid": "blk_cf8fcc20",
+        "componentId": "end-signoff",
+        "params": {
+          "credits": "整理 / InkPress 工作台\n版式 / 风物旅记",
+          "date": "2026 · 刊印",
+          "seal": "完",
+          "accentColor": "#287a72",
+          "borderColor": "#e2ddd0",
+          "mutedColor": "#8a8e84"
+        }
+      }
+    ],
+    "wordCount": 325,
+    "createdAt": 1795247407305,
+    "updatedAt": 1795247407305
+  },
+  {
+    "id": "armwq3slkhsjso",
+    "title": "核查存档-1795247138136",
+    "mode": "wechat",
+    "templateId": "workbench",
+    "blocks": [
+      {
+        "uid": "blk_2aa31eff",
+        "componentId": "title-card",
+        "params": {
+          "kicker": "VOL. 14 · 生活散记",
+          "title": "在日常的缝隙里，把文字排成喜欢的样子",
+          "subtitle": "缓慢观察、认真记录，给每一个普通黄昏留一页纸的厚度。",
+          "author": "文 / 排版工作台",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "radius": 8,
+          "bgImage": "",
+          "bgHeight": 260,
+          "bgScrim": 0.62
+        }
+      },
+      {
+        "uid": "blk_3525d066",
+        "componentId": "section-heading",
+        "params": {
+          "index": "01",
+          "sublabel": "PART ONE",
+          "title": "把注意力还给手边的事",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "titleColor": "#1E293B",
+          "lineColor": "#e2ddd0",
+          "mutedColor": "#64748B",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "padY": 2,
+          "padX": 0
+        }
+      },
+      {
+        "uid": "blk_34aef4c3",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "很多值得记住的瞬间，往往发生在一天的边缘。煮水等待沸腾的三分钟、傍晚阳台斜进来的半格光影，或者翻旧书时掉出来的一张车票。\n\n排版也是如此，==克制的留白和舒适的行距==，能让文字自己呼吸。",
+          "fontSize": 0,
+          "align": "left",
+          "textColor": "#1E293B",
+          "highlight": "line",
+          "highlightColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_6a75dca1",
+        "componentId": "step-card",
+        "params": {
+          "stepNo": "STEP 01",
+          "title": "先确定文章的呼吸节奏",
+          "desc": "把长段落拆成三到四行一组，每隔两段留出一次视觉停顿，让手机屏幕上的阅读不至于压迫。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "badgeBg": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_79aceb21",
+        "componentId": "timeline-item",
+        "params": {
+          "time": "17:30 · 傍晚散步",
+          "heading": "拐进巷口那家刚亮灯的面包房",
+          "detail": "刚出炉的碱水包带着麦香，店主在黑板上写下今日限定口味。顺手拍了一张门头的暖光。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "lineColor": "#e2ddd0",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_ec5c41ec",
+        "componentId": "info-card",
+        "params": {
+          "tag": "本期备忘 · NOTE",
+          "title": "拍摄与排版小贴士",
+          "items": "器材：随身卡片机 / 35mm 焦段\n色调：暖纸底 + 低饱和自然光\n建议：单张图片宽度控制在 1080px 以内",
+          "bgColor": "#F1F5F9",
+          "accentColor": "#0F172A",
+          "borderStyle": "solid"
+        }
+      },
+      {
+        "uid": "blk_b1ad634c",
+        "componentId": "quote-highlight",
+        "params": {
+          "quote": "生活不是用来赶路的清单，\n而是允许自己停下来看清微光的瞬间。",
+          "source": "—— 《日常手帖》",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "quoteColor": "#30332e",
+          "sourceColor": "#8a8e84",
+          "align": "center",
+          "bgImage": "",
+          "bgHeight": 220,
+          "bgScrim": 0.6
+        }
+      },
+      {
+        "uid": "blk_91da158c",
+        "componentId": "citation-block",
+        "params": {
+          "label": "摘录",
+          "content": "好的版式像一扇干净的窗，读者透过它直接看见文字里的风景，而不会先被窗户本身的雕花抢走视线。",
+          "author": "来自 排版手记",
+          "bgColor": "#F1F5F9"
+        }
+      },
+      {
+        "uid": "blk_c18b9bdf",
+        "componentId": "image-text-card",
+        "params": {
+          "image": "",
+          "caption": "图 01 / 午后窗台上的鼠尾草与旧书",
+          "note": "光线从侧窗斜照进来时，纸面会呈现出温和的颗粒感。",
+          "radius": 4,
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_cd06b9e9",
+        "componentId": "pure-image",
+        "params": {
+          "image": "",
+          "widthPercent": 100,
+          "radius": 8,
+          "caption": "记录于秋日午后",
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_e947ee93",
+        "componentId": "chapter-gif",
+        "params": {
+          "style": "sage_leaf",
+          "number": "1",
+          "subtitle": "CHAPTER",
+          "title": "清晨的一杯热茶",
+          "size": 76,
+          "image": ""
+        }
+      },
+      {
+        "uid": "blk_75eb1418",
+        "componentId": "motion-divider",
+        "params": {
+          "image": "",
+          "width": 220,
+          "hint": ""
+        }
+      },
+      {
+        "uid": "blk_7fa5e0fd",
+        "componentId": "static-divider",
+        "params": {
+          "symbol": "· · ·",
+          "label": "",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_e01e1746",
+        "componentId": "follow-card",
+        "params": {
+          "image": "",
+          "accountName": "InkPress · 排版工作台",
+          "slogan": "每周分享排版灵感、生活切片与温柔设计",
+          "ctaText": "点个关注 · 设为星标不错过每次更新",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "ctaBg": "#eef4e8",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8,
+          "bgImage": "",
+          "bgHeight": 200,
+          "bgScrim": 0.6
+        }
+      },
+      {
+        "uid": "blk_065cc97b",
+        "componentId": "end-signoff",
+        "params": {
+          "credits": "文字 / 编辑部\n排版 / InkPress 工作台\n图源 / 示例素材库",
+          "date": "2026 · 冬",
+          "seal": "完",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_f18d4359",
+        "componentId": "sticker-block",
+        "params": {
+          "image": "at1jstn",
+          "size": 96,
+          "padTop": 18,
+          "padBottom": 18,
+          "align": "center",
+          "caption": ""
+        }
+      },
+      {
+        "uid": "blk_f8c9018c",
+        "componentId": "chapter-serif",
+        "params": {
+          "number": "01",
+          "total": "",
+          "title": "先把今天看清楚",
+          "subtitle": "CHAPTER",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_54d2c178",
+        "componentId": "chapter-frame",
+        "params": {
+          "number": "01",
+          "total": "",
+          "title": "街角的灯",
+          "sublabel": "STREET",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_6dfa503f",
+        "componentId": "chapter-dot",
+        "params": {
+          "number": "1",
+          "total": "",
+          "title": "先喝一口温水",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_3bacc248",
+        "componentId": "chapter-ink",
+        "params": {
+          "number": "壹",
+          "total": "",
+          "title": "有些书是用来陪夜的",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_65d90bab",
+        "componentId": "chapter-geo",
+        "params": {
+          "number": "01",
+          "total": "",
+          "title": "一片湖的安静",
+          "coord": "N30°15′ · E120°09′",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_14653e1e",
+        "componentId": "margin-note",
+        "params": {
+          "text": "留白不是空，是给读者留的座位。",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_c525563e",
+        "componentId": "stamp-life",
+        "params": {
+          "glyph": "☀",
+          "text": "今日 · 晴 · 宜慢",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_6eb09c07",
+        "componentId": "night-meter",
+        "params": {
+          "minutes": "6",
+          "text": "夜读 · 把灯调暗一点",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_7abb2e91",
+        "componentId": "geo-coord",
+        "params": {
+          "coord": "N30°15′ E120°09′",
+          "alt": "海拔 12m · 湖岸",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_7b4cd59d",
+        "componentId": "city-transit",
+        "params": {
+          "time": "18:40",
+          "line": "地铁 2 号线",
+          "weather": "晴",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_8f4ae9ab",
+        "componentId": "image-hero-card",
+        "params": {
+          "image": "",
+          "kicker": "FEATURE · 专题",
+          "title": "在画面的深处，读到文字",
+          "subtitle": "背景是图，文字浮于其上，遮罩让两者都清晰。",
+          "height": 240,
+          "align": "left",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_8ea68ffe",
+        "componentId": "chapter-hero",
+        "params": {
+          "image": "",
+          "number": "01",
+          "total": "",
+          "title": "出发，向山海",
+          "height": 180
+        }
+      },
+      {
+        "uid": "blk_e68922ff",
+        "componentId": "capsule-badge",
+        "params": {
+          "text": "DAILY NOTES · 生活手记",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_e537ad2f",
+        "componentId": "date-weather",
+        "params": {
+          "date": "📅 NOV · 初冬随笔",
+          "weather": "☀️ 晴 · 16°C",
+          "mood": "☕ 宜慢煮热茶",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_9bbf600d",
+        "componentId": "archive-masthead",
+        "params": {
+          "masthead": "WARM LIVING ARCHIVE · 温暖生活志",
+          "volume": "VOL. 12",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_b41d4668",
+        "componentId": "lead-quote",
+        "params": {
+          "content": "把日子过慢一点，去留意清晨杯沿升起的热气、傍晚风吹过窗纱的弧度，以及那些微小却笃定的日常瞬间。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_480569e0",
+        "componentId": "chapter-kicker",
+        "params": {
+          "kicker": "PART ONE · MORNING ROUTINE",
+          "title": "让阳光比手机屏幕更早唤醒你",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_699b2c00",
+        "componentId": "chapter-bracket",
+        "params": {
+          "label": "壹 · 器物里的温度",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9"
+        }
+      },
+      {
+        "uid": "blk_87dc1c3b",
+        "componentId": "recommend-card",
+        "params": {
+          "name": "🕯️ 手工大豆蜡木芯香薰蜡烛",
+          "rating": "私藏爱用 ★★★★★",
+          "desc": "木质烛芯点燃时会有轻微的壁炉柴火噼啪声，前调是清冽的佛手柑，后调慢慢沉入温暖的雪松与檀木，非常适合雨天夜读时点亮。",
+          "scene": "💡 适用场景：睡前阅读 / 居家办公 / 冬日独处",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_63672767",
+        "componentId": "spec-card",
+        "params": {
+          "title": "☕ 今日手冲记录 · 埃塞俄比亚日晒耶加",
+          "rows": "粉水比例：15g 粉 : 225ml 水 (1:15)\n冲煮水温：91°C（浅中烘）\n风味主调：柑橘 · 茉莉花香 · 蜂蜜尾韵",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_5af16bbf",
+        "componentId": "polaroid-frame",
+        "params": {
+          "image": "",
+          "caption": "▲ 午后三点，阳光刚好斜照在胡桃木餐桌上",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B",
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_702dc5b5",
+        "componentId": "dual-image-grid",
+        "params": {
+          "imageLeft": "",
+          "imageRight": "",
+          "captionLeft": "晨间窗台一角",
+          "captionRight": "新入手的粗陶杯",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B",
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_c80620ee",
+        "componentId": "qa-bubbles",
+        "params": {
+          "question": "总是觉得下班回家后时间过得飞快，怎么才能拥有充实的夜晚？",
+          "answer": "先从“进门后半小时不坐进沙发刷手机”开始。冲个热水澡、换上舒服的家居服，把工作与生活的界限先用仪式感切开。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "paperColor": "#FFFDF9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "softColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_3c87f2e0",
+        "componentId": "before-after",
+        "params": {
+          "beforeLabel": "✕ 过去的周末",
+          "afterLabel": "✓ 现在的周末",
+          "before": "报复性熬夜到凌晨两点，第二天中午醒来头昏脑胀，在自责中度过周日下午。",
+          "after": "周六早上九点去逛早市买鲜花，下午留出两小时泡茶看书，周一清晨依然神清气爽。",
+          "accentColor": "#0F172A",
+          "oldColor": "#B8ACA0",
+          "oldBg": "#F7F3EE",
+          "oldText": "#7A6F64",
+          "bgColor": "#F1F5F9",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_91ee15bd",
+        "componentId": "routine-timeline",
+        "params": {
+          "title": "🕰️ 我的晚间松弛时间轴（21:00 - 23:00）",
+          "entries": "21:00｜调暗客厅主灯，只留一盏 2700K 暖黄落地灯。\n21:30｜将手机放在客厅充电，带一本纸质书进卧室。\n22:30｜涂护手霜，听着白噪音雨声安然入睡。",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_26452dab",
+        "componentId": "comment-signoff",
+        "params": {
+          "prompt": "💬 今日留言小互动",
+          "invite": "最近有什么让你觉得“生活真美好”的微小瞬间？\n欢迎在评论区告诉我，我们一起收集日常里的微光。",
+          "signoff": "撰文 & 排版 / InkPress · 感谢你的每一次阅读与「在看」",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_ea4d59d3",
+        "componentId": "svg-envelope",
+        "params": {
+          "heading": "✦ 今日生活寄语 ✦",
+          "line1": "“允许一切发生，",
+          "line2": "像午后的树影接纳每一阵微风。”",
+          "foot": "— 感谢你读到这里 · 祝今天愉快 —",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_9aa6e094",
+        "componentId": "svg-lamp",
+        "params": {
+          "hint1": "夜深了，",
+          "hint2": "点击拉绳，留一盏暖灯",
+          "nightTitle": "🌙 2700K 晚安电台",
+          "night1": "把今天的疲惫留在门外，",
+          "night2": "愿你今夜有个温暖的好梦。",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "glowColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_7a0a1ba3",
+        "componentId": "svg-album",
+        "params": {
+          "hint": "⇄ 左右滑动翻阅 · 本周胶片生活碎片",
+          "image1": "",
+          "image2": "",
+          "image3": "",
+          "title1": "01 · 街角胡桃木咖啡馆",
+          "title2": "02 · 早市五元一束的洋甘菊",
+          "title3": "03 · 周末午后的枕边书",
+          "desc1": "靠窗的位置刚好能看见梧桐叶落下的轨迹，热拿铁的拉花很扎实。",
+          "desc2": "插在空的果酱玻璃瓶里，整个书房都弥漫着淡淡的青草苹果香。",
+          "desc3": "重读旧书就像与老友重逢，空白处的铅笔批注记录着三年前的心境。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_20632c03",
+        "componentId": "svg-fortune",
+        "params": {
+          "title": "✨ 今日生活灵感签 · 宜独处充电 ✨",
+          "line": "“去散步吧，不戴耳机，听听风吹过树叶的声音。”",
+          "foot": "幸运小物：木质调护手霜 / 热焙乌龙茶",
+          "coverText": "🎁 点击抽取你的今日生活签",
+          "coverSub": "TAP TO REVEAL TODAY'S INSPIRATION",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_8ffd4abe",
+        "componentId": "svg-coffee",
+        "params": {
+          "caption": "TAKE A SLOW BREAK",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_ee2e62f4",
+        "componentId": "svg-checklist",
+        "params": {
+          "title": "✦ 今日松弛感微习惯（点击圆圈打卡）",
+          "item1": "起床后先喝一杯温水，不急着看消息",
+          "item2": "傍晚散步 20 分钟，抬头看看晚霞",
+          "item3": "23:00 前放下手机，读几页喜欢的闲书",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_1ed6e62d",
+        "componentId": "seal-badge",
+        "params": {
+          "text": "二十四节气 · 霜降",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "radius": 3
+        }
+      },
+      {
+        "uid": "blk_a68c0d05",
+        "componentId": "axis-title",
+        "params": {
+          "title": "秋深露重，宜烹老白茶",
+          "sublabel": "",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_49eed247",
+        "componentId": "trio-card",
+        "params": {
+          "label": "— 霜降三候 —",
+          "node1": "一候豺乃祭兽",
+          "node2": "二候草木黄落",
+          "node3": "三候蛰虫咸俯",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_a3586c82",
+        "componentId": "digest-masthead",
+        "params": {
+          "masthead": "WEEKLY DIGEST · 灵感周刊",
+          "volume": "VOL. 88",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_373800cc",
+        "componentId": "digest-entry",
+        "params": {
+          "tag": "",
+          "title": "《如何建立个人的数字花园与长期知识复利》",
+          "reason": "摒弃传统的文件夹层级分类，用双向链接与主题地图让零散笔记在三年后依然能产生连接。",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_4f862a08",
+        "componentId": "muji-note",
+        "params": {
+          "text": "物之美，在于用之久",
+          "height": 180,
+          "mutedColor": "#64748B",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_27bd7fae",
+        "componentId": "linen-card",
+        "params": {
+          "title": "",
+          "content": "少一点物，多一点空。收纳不是把东西藏起来，是给每件物留一个固定的家。",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_5a9394a6",
+        "componentId": "outro-question",
+        "params": {
+          "text": "今天哪一个小瞬间，值得被记录下来？",
+          "fontSize": 14,
+          "inkColor": "#3E362E"
+        }
+      },
+      {
+        "uid": "blk_92a9fad0",
+        "componentId": "brand-outro-card",
+        "params": {
+          "image": "",
+          "badgeSize": 48,
+          "accountName": "InkPress · 排版工作台",
+          "volText": "No.001 · 刊物手记",
+          "stamp": "样",
+          "statement1": "原创整理 · 引用素材均已注明出处",
+          "statement2": "仅供学习交流 · 如有不妥请联系删除",
+          "ctaTag": "互动口令",
+          "ctaPrefix": "后台回复「",
+          "keyword": "排版",
+          "ctaSuffix": "」领本期组件清单",
+          "accentColor": "#0F172A",
+          "sageInk": "#4A5A46",
+          "brownInk": "#7D5632",
+          "paperColor": "#FBF7EF",
+          "inkColor": "#3E362E",
+          "mutedColor": "#64748B",
+          "borderColor": "#CBD5E1",
+          "dashColor": "#DFD6C7",
+          "hairColor": "#E8E1D5",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_351ba9ef",
+        "componentId": "signoff-inline",
+        "params": {
+          "credits": "主理 / 采编：编辑部",
+          "seal": "样",
+          "volume": "Vol.12",
+          "accentColor": "#0F172A",
+          "sageInk": "#4A5A46",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_52e7f435",
+        "componentId": "credit-line",
+        "params": {
+          "text": "图 / 排版工作台 · 示例图库",
+          "index": "",
+          "source": "",
+          "align": "left",
+          "marginTop": 6,
+          "sageInk": "#4A5A46",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_d230a238",
+        "componentId": "digest-badge",
+        "params": {
+          "text": "精选",
+          "align": "left",
+          "accentColor": "#0F172A",
+          "sageInk": "#4A5A46",
+          "bgColor": "#F1F5F9"
+        }
+      },
+      {
+        "uid": "blk_bb6b8387",
+        "componentId": "title-card",
+        "params": {
+          "kicker": "NIGHT READING · 夜刊",
+          "title": "在日常的缝隙里，把文字排成喜欢的样子",
+          "subtitle": "缓慢观察、认真记录，给每一个普通黄昏留一页纸的厚度。",
+          "author": "文 / 排版工作台",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "radius": 8,
+          "bgImage": "",
+          "bgHeight": 260,
+          "bgScrim": 0.62
+        }
+      },
+      {
+        "uid": "blk_dbc3fc04",
+        "componentId": "section-heading",
+        "params": {
+          "index": "NIGHT · 01",
+          "sublabel": "QUIET HOUR",
+          "title": "把注意力还给手边的事",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "titleColor": "#1E293B",
+          "lineColor": "#3a3e3c",
+          "mutedColor": "#64748B",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "padY": 16,
+          "padX": 18
+        }
+      },
+      {
+        "uid": "blk_32f56745",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "很多值得记住的瞬间，往往发生在一天的边缘。煮水等待沸腾的三分钟、傍晚阳台斜进来的半格光影，或者翻旧书时掉出来的一张车票。\n\n排版也是如此，==克制的留白和舒适的行距==，能让文字自己呼吸。",
+          "fontSize": 0,
+          "align": "left",
+          "textColor": "#1E293B",
+          "highlight": "line",
+          "highlightColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_388adf87",
+        "componentId": "step-card",
+        "params": {
+          "stepNo": "CHAPTER 01",
+          "title": "先确定文章的呼吸节奏",
+          "desc": "把长段落拆成三到四行一组，每隔两段留出一次视觉停顿，让手机屏幕上的阅读不至于压迫。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "badgeBg": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_abf8091d",
+        "componentId": "timeline-item",
+        "params": {
+          "time": "23:15 · 深夜电台",
+          "heading": "拐进巷口那家刚亮灯的面包房",
+          "detail": "刚出炉的碱水包带着麦香，店主在黑板上写下今日限定口味。顺手拍了一张门头的暖光。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "lineColor": "#3f4340",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_995e845a",
+        "componentId": "info-card",
+        "params": {
+          "tag": "本期备忘 · NOTE",
+          "title": "拍摄与排版小贴士",
+          "items": "器材：随身卡片机 / 35mm 焦段\n色调：暖纸底 + 低饱和自然光\n建议：单张图片宽度控制在 1080px 以内",
+          "bgColor": "#F1F5F9",
+          "accentColor": "#0F172A",
+          "borderStyle": "solid"
+        }
+      },
+      {
+        "uid": "blk_3cc9148a",
+        "componentId": "quote-highlight",
+        "params": {
+          "quote": "生活不是用来赶路的清单，\n而是允许自己停下来看清微光的瞬间。",
+          "source": "—— 《日常手帖》",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "quoteColor": "#f3efe6",
+          "sourceColor": "#9c988e",
+          "align": "center",
+          "bgImage": "",
+          "bgHeight": 220,
+          "bgScrim": 0.6
+        }
+      },
+      {
+        "uid": "blk_df1e5113",
+        "componentId": "citation-block",
+        "params": {
+          "label": "摘录",
+          "content": "好的版式像一扇干净的窗，读者透过它直接看见文字里的风景，而不会先被窗户本身的雕花抢走视线。",
+          "author": "来自 排版手记",
+          "bgColor": "#F1F5F9"
+        }
+      },
+      {
+        "uid": "blk_f01d4194",
+        "componentId": "image-text-card",
+        "params": {
+          "image": "",
+          "caption": "图 01 / 午后窗台上的鼠尾草与旧书",
+          "note": "光线从侧窗斜照进来时，纸面会呈现出温和的颗粒感。",
+          "radius": 4,
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_182a8d7e",
+        "componentId": "pure-image",
+        "params": {
+          "image": "",
+          "widthPercent": 100,
+          "radius": 8,
+          "caption": "记录于秋日午后",
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_4574f536",
+        "componentId": "chapter-gif",
+        "params": {
+          "style": "sage_leaf",
+          "number": "1",
+          "subtitle": "CHAPTER",
+          "title": "清晨的一杯热茶",
+          "size": 76,
+          "image": ""
+        }
+      },
+      {
+        "uid": "blk_5662f59a",
+        "componentId": "motion-divider",
+        "params": {
+          "image": "",
+          "width": 220,
+          "hint": ""
+        }
+      },
+      {
+        "uid": "blk_f8ad1770",
+        "componentId": "static-divider",
+        "params": {
+          "symbol": "· · ·",
+          "label": "",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_47fe63d9",
+        "componentId": "follow-card",
+        "params": {
+          "image": "",
+          "accountName": "InkPress · 排版工作台",
+          "slogan": "每周分享排版灵感、生活切片与温柔设计",
+          "ctaText": "星标夜刊 · 愿每晚都有安稳字句",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "ctaBg": "#191c1b",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8,
+          "bgImage": "",
+          "bgHeight": 200,
+          "bgScrim": 0.6
+        }
+      }
+    ],
+    "wordCount": 2798,
+    "createdAt": 1795247138609,
+    "updatedAt": 1795247138609
+  },
+  {
+    "id": "armwq3n2vicfby",
+    "title": "核查存档-1795246880872",
+    "mode": "wechat",
+    "templateId": "workbench",
+    "blocks": [
+      {
+        "uid": "blk_6288907d",
+        "componentId": "title-card",
+        "params": {
+          "kicker": "VOL. 14 · 生活散记",
+          "title": "在日常的缝隙里，把文字排成喜欢的样子",
+          "subtitle": "缓慢观察、认真记录，给每一个普通黄昏留一页纸的厚度。",
+          "author": "文 / 排版工作台",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "radius": 8,
+          "bgImage": "",
+          "bgHeight": 260,
+          "bgScrim": 0.62
+        }
+      },
+      {
+        "uid": "blk_c632b812",
+        "componentId": "section-heading",
+        "params": {
+          "index": "01",
+          "sublabel": "PART ONE",
+          "title": "把注意力还给手边的事",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "titleColor": "#1E293B",
+          "lineColor": "#e2ddd0",
+          "mutedColor": "#64748B",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "padY": 2,
+          "padX": 0
+        }
+      },
+      {
+        "uid": "blk_3c26fdfc",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "很多值得记住的瞬间，往往发生在一天的边缘。煮水等待沸腾的三分钟、傍晚阳台斜进来的半格光影，或者翻旧书时掉出来的一张车票。\n\n排版也是如此，==克制的留白和舒适的行距==，能让文字自己呼吸。",
+          "fontSize": 0,
+          "align": "left",
+          "textColor": "#1E293B",
+          "highlight": "line",
+          "highlightColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_63112c5a",
+        "componentId": "step-card",
+        "params": {
+          "stepNo": "STEP 01",
+          "title": "先确定文章的呼吸节奏",
+          "desc": "把长段落拆成三到四行一组，每隔两段留出一次视觉停顿，让手机屏幕上的阅读不至于压迫。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "badgeBg": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_ab1eb1b3",
+        "componentId": "timeline-item",
+        "params": {
+          "time": "17:30 · 傍晚散步",
+          "heading": "拐进巷口那家刚亮灯的面包房",
+          "detail": "刚出炉的碱水包带着麦香，店主在黑板上写下今日限定口味。顺手拍了一张门头的暖光。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "lineColor": "#e2ddd0",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_a39d926f",
+        "componentId": "info-card",
+        "params": {
+          "tag": "本期备忘 · NOTE",
+          "title": "拍摄与排版小贴士",
+          "items": "器材：随身卡片机 / 35mm 焦段\n色调：暖纸底 + 低饱和自然光\n建议：单张图片宽度控制在 1080px 以内",
+          "bgColor": "#F1F5F9",
+          "accentColor": "#0F172A",
+          "borderStyle": "solid"
+        }
+      },
+      {
+        "uid": "blk_9d102910",
+        "componentId": "quote-highlight",
+        "params": {
+          "quote": "生活不是用来赶路的清单，\n而是允许自己停下来看清微光的瞬间。",
+          "source": "—— 《日常手帖》",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "quoteColor": "#30332e",
+          "sourceColor": "#8a8e84",
+          "align": "center",
+          "bgImage": "",
+          "bgHeight": 220,
+          "bgScrim": 0.6
+        }
+      },
+      {
+        "uid": "blk_88ddae3e",
+        "componentId": "citation-block",
+        "params": {
+          "label": "摘录",
+          "content": "好的版式像一扇干净的窗，读者透过它直接看见文字里的风景，而不会先被窗户本身的雕花抢走视线。",
+          "author": "来自 排版手记",
+          "bgColor": "#F1F5F9"
+        }
+      },
+      {
+        "uid": "blk_9f4cbef7",
+        "componentId": "image-text-card",
+        "params": {
+          "image": "",
+          "caption": "图 01 / 午后窗台上的鼠尾草与旧书",
+          "note": "光线从侧窗斜照进来时，纸面会呈现出温和的颗粒感。",
+          "radius": 4,
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_2adf0e5a",
+        "componentId": "pure-image",
+        "params": {
+          "image": "",
+          "widthPercent": 100,
+          "radius": 8,
+          "caption": "记录于秋日午后",
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_bc58173e",
+        "componentId": "chapter-gif",
+        "params": {
+          "style": "sage_leaf",
+          "number": "1",
+          "subtitle": "CHAPTER",
+          "title": "清晨的一杯热茶",
+          "size": 76,
+          "image": ""
+        }
+      },
+      {
+        "uid": "blk_23571cee",
+        "componentId": "motion-divider",
+        "params": {
+          "image": "",
+          "width": 220,
+          "hint": ""
+        }
+      },
+      {
+        "uid": "blk_e074f460",
+        "componentId": "static-divider",
+        "params": {
+          "symbol": "· · ·",
+          "label": "",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_7a82d893",
+        "componentId": "follow-card",
+        "params": {
+          "image": "",
+          "accountName": "InkPress · 排版工作台",
+          "slogan": "每周分享排版灵感、生活切片与温柔设计",
+          "ctaText": "点个关注 · 设为星标不错过每次更新",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "ctaBg": "#eef4e8",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8,
+          "bgImage": "",
+          "bgHeight": 200,
+          "bgScrim": 0.6
+        }
+      },
+      {
+        "uid": "blk_7d19ac70",
+        "componentId": "end-signoff",
+        "params": {
+          "credits": "文字 / 编辑部\n排版 / InkPress 工作台\n图源 / 示例素材库",
+          "date": "2026 · 冬",
+          "seal": "完",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_a17ae419",
+        "componentId": "sticker-block",
+        "params": {
+          "image": "at1jstn",
+          "size": 96,
+          "padTop": 18,
+          "padBottom": 18,
+          "align": "center",
+          "caption": ""
+        }
+      },
+      {
+        "uid": "blk_566145a9",
+        "componentId": "chapter-serif",
+        "params": {
+          "number": "01",
+          "total": "",
+          "title": "先把今天看清楚",
+          "subtitle": "CHAPTER",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_fb588fe4",
+        "componentId": "chapter-frame",
+        "params": {
+          "number": "01",
+          "total": "",
+          "title": "街角的灯",
+          "sublabel": "STREET",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_071418a8",
+        "componentId": "chapter-dot",
+        "params": {
+          "number": "1",
+          "total": "",
+          "title": "先喝一口温水",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_6e4a27d3",
+        "componentId": "chapter-ink",
+        "params": {
+          "number": "壹",
+          "total": "",
+          "title": "有些书是用来陪夜的",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_8bd0cd38",
+        "componentId": "chapter-geo",
+        "params": {
+          "number": "01",
+          "total": "",
+          "title": "一片湖的安静",
+          "coord": "N30°15′ · E120°09′",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_c025e9e9",
+        "componentId": "margin-note",
+        "params": {
+          "text": "留白不是空，是给读者留的座位。",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_9cd8265f",
+        "componentId": "stamp-life",
+        "params": {
+          "glyph": "☀",
+          "text": "今日 · 晴 · 宜慢",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_f2dac694",
+        "componentId": "night-meter",
+        "params": {
+          "minutes": "6",
+          "text": "夜读 · 把灯调暗一点",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_06bb9eca",
+        "componentId": "geo-coord",
+        "params": {
+          "coord": "N30°15′ E120°09′",
+          "alt": "海拔 12m · 湖岸",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_ec7a3166",
+        "componentId": "city-transit",
+        "params": {
+          "time": "18:40",
+          "line": "地铁 2 号线",
+          "weather": "晴",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_36f88016",
+        "componentId": "image-hero-card",
+        "params": {
+          "image": "",
+          "kicker": "FEATURE · 专题",
+          "title": "在画面的深处，读到文字",
+          "subtitle": "背景是图，文字浮于其上，遮罩让两者都清晰。",
+          "height": 240,
+          "align": "left",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_69ed8547",
+        "componentId": "chapter-hero",
+        "params": {
+          "image": "",
+          "number": "01",
+          "total": "",
+          "title": "出发，向山海",
+          "height": 180
+        }
+      },
+      {
+        "uid": "blk_a8dce6cc",
+        "componentId": "capsule-badge",
+        "params": {
+          "text": "DAILY NOTES · 生活手记",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_05fd9450",
+        "componentId": "date-weather",
+        "params": {
+          "date": "📅 NOV · 初冬随笔",
+          "weather": "☀️ 晴 · 16°C",
+          "mood": "☕ 宜慢煮热茶",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_32c9504b",
+        "componentId": "archive-masthead",
+        "params": {
+          "masthead": "WARM LIVING ARCHIVE · 温暖生活志",
+          "volume": "VOL. 12",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_fef80ee1",
+        "componentId": "lead-quote",
+        "params": {
+          "content": "把日子过慢一点，去留意清晨杯沿升起的热气、傍晚风吹过窗纱的弧度，以及那些微小却笃定的日常瞬间。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_e4722fd0",
+        "componentId": "chapter-kicker",
+        "params": {
+          "kicker": "PART ONE · MORNING ROUTINE",
+          "title": "让阳光比手机屏幕更早唤醒你",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_f4062e4f",
+        "componentId": "chapter-bracket",
+        "params": {
+          "label": "壹 · 器物里的温度",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9"
+        }
+      },
+      {
+        "uid": "blk_516161a8",
+        "componentId": "recommend-card",
+        "params": {
+          "name": "🕯️ 手工大豆蜡木芯香薰蜡烛",
+          "rating": "私藏爱用 ★★★★★",
+          "desc": "木质烛芯点燃时会有轻微的壁炉柴火噼啪声，前调是清冽的佛手柑，后调慢慢沉入温暖的雪松与檀木，非常适合雨天夜读时点亮。",
+          "scene": "💡 适用场景：睡前阅读 / 居家办公 / 冬日独处",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_db77d8ef",
+        "componentId": "spec-card",
+        "params": {
+          "title": "☕ 今日手冲记录 · 埃塞俄比亚日晒耶加",
+          "rows": "粉水比例：15g 粉 : 225ml 水 (1:15)\n冲煮水温：91°C（浅中烘）\n风味主调：柑橘 · 茉莉花香 · 蜂蜜尾韵",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_4952883d",
+        "componentId": "polaroid-frame",
+        "params": {
+          "image": "",
+          "caption": "▲ 午后三点，阳光刚好斜照在胡桃木餐桌上",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B",
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_0a6a1d3c",
+        "componentId": "dual-image-grid",
+        "params": {
+          "imageLeft": "",
+          "imageRight": "",
+          "captionLeft": "晨间窗台一角",
+          "captionRight": "新入手的粗陶杯",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B",
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_e448be14",
+        "componentId": "qa-bubbles",
+        "params": {
+          "question": "总是觉得下班回家后时间过得飞快，怎么才能拥有充实的夜晚？",
+          "answer": "先从“进门后半小时不坐进沙发刷手机”开始。冲个热水澡、换上舒服的家居服，把工作与生活的界限先用仪式感切开。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "paperColor": "#FFFDF9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "softColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_1bc7e918",
+        "componentId": "before-after",
+        "params": {
+          "beforeLabel": "✕ 过去的周末",
+          "afterLabel": "✓ 现在的周末",
+          "before": "报复性熬夜到凌晨两点，第二天中午醒来头昏脑胀，在自责中度过周日下午。",
+          "after": "周六早上九点去逛早市买鲜花，下午留出两小时泡茶看书，周一清晨依然神清气爽。",
+          "accentColor": "#0F172A",
+          "oldColor": "#B8ACA0",
+          "oldBg": "#F7F3EE",
+          "oldText": "#7A6F64",
+          "bgColor": "#F1F5F9",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_045ba35e",
+        "componentId": "routine-timeline",
+        "params": {
+          "title": "🕰️ 我的晚间松弛时间轴（21:00 - 23:00）",
+          "entries": "21:00｜调暗客厅主灯，只留一盏 2700K 暖黄落地灯。\n21:30｜将手机放在客厅充电，带一本纸质书进卧室。\n22:30｜涂护手霜，听着白噪音雨声安然入睡。",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_90deb539",
+        "componentId": "comment-signoff",
+        "params": {
+          "prompt": "💬 今日留言小互动",
+          "invite": "最近有什么让你觉得“生活真美好”的微小瞬间？\n欢迎在评论区告诉我，我们一起收集日常里的微光。",
+          "signoff": "撰文 & 排版 / InkPress · 感谢你的每一次阅读与「在看」",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_5fc4a016",
+        "componentId": "svg-envelope",
+        "params": {
+          "heading": "✦ 今日生活寄语 ✦",
+          "line1": "“允许一切发生，",
+          "line2": "像午后的树影接纳每一阵微风。”",
+          "foot": "— 感谢你读到这里 · 祝今天愉快 —",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_02dd18ef",
+        "componentId": "svg-lamp",
+        "params": {
+          "hint1": "夜深了，",
+          "hint2": "点击拉绳，留一盏暖灯",
+          "nightTitle": "🌙 2700K 晚安电台",
+          "night1": "把今天的疲惫留在门外，",
+          "night2": "愿你今夜有个温暖的好梦。",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "glowColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_89261169",
+        "componentId": "svg-album",
+        "params": {
+          "hint": "⇄ 左右滑动翻阅 · 本周胶片生活碎片",
+          "image1": "",
+          "image2": "",
+          "image3": "",
+          "title1": "01 · 街角胡桃木咖啡馆",
+          "title2": "02 · 早市五元一束的洋甘菊",
+          "title3": "03 · 周末午后的枕边书",
+          "desc1": "靠窗的位置刚好能看见梧桐叶落下的轨迹，热拿铁的拉花很扎实。",
+          "desc2": "插在空的果酱玻璃瓶里，整个书房都弥漫着淡淡的青草苹果香。",
+          "desc3": "重读旧书就像与老友重逢，空白处的铅笔批注记录着三年前的心境。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_407d33c6",
+        "componentId": "svg-fortune",
+        "params": {
+          "title": "✨ 今日生活灵感签 · 宜独处充电 ✨",
+          "line": "“去散步吧，不戴耳机，听听风吹过树叶的声音。”",
+          "foot": "幸运小物：木质调护手霜 / 热焙乌龙茶",
+          "coverText": "🎁 点击抽取你的今日生活签",
+          "coverSub": "TAP TO REVEAL TODAY'S INSPIRATION",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_96991eae",
+        "componentId": "svg-coffee",
+        "params": {
+          "caption": "TAKE A SLOW BREAK",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_f655fe1f",
+        "componentId": "svg-checklist",
+        "params": {
+          "title": "✦ 今日松弛感微习惯（点击圆圈打卡）",
+          "item1": "起床后先喝一杯温水，不急着看消息",
+          "item2": "傍晚散步 20 分钟，抬头看看晚霞",
+          "item3": "23:00 前放下手机，读几页喜欢的闲书",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_10eb072a",
+        "componentId": "seal-badge",
+        "params": {
+          "text": "二十四节气 · 霜降",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "radius": 3
+        }
+      },
+      {
+        "uid": "blk_c1717be3",
+        "componentId": "axis-title",
+        "params": {
+          "title": "秋深露重，宜烹老白茶",
+          "sublabel": "",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_8fd1c7dc",
+        "componentId": "trio-card",
+        "params": {
+          "label": "— 霜降三候 —",
+          "node1": "一候豺乃祭兽",
+          "node2": "二候草木黄落",
+          "node3": "三候蛰虫咸俯",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_54407543",
+        "componentId": "digest-masthead",
+        "params": {
+          "masthead": "WEEKLY DIGEST · 灵感周刊",
+          "volume": "VOL. 88",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_0445e69b",
+        "componentId": "digest-entry",
+        "params": {
+          "tag": "",
+          "title": "《如何建立个人的数字花园与长期知识复利》",
+          "reason": "摒弃传统的文件夹层级分类，用双向链接与主题地图让零散笔记在三年后依然能产生连接。",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_8971b132",
+        "componentId": "muji-note",
+        "params": {
+          "text": "物之美，在于用之久",
+          "height": 180,
+          "mutedColor": "#64748B",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_bd6584c6",
+        "componentId": "linen-card",
+        "params": {
+          "title": "",
+          "content": "少一点物，多一点空。收纳不是把东西藏起来，是给每件物留一个固定的家。",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_8c7f69f7",
+        "componentId": "outro-question",
+        "params": {
+          "text": "今天哪一个小瞬间，值得被记录下来？",
+          "fontSize": 14,
+          "inkColor": "#3E362E"
+        }
+      },
+      {
+        "uid": "blk_340b2941",
+        "componentId": "brand-outro-card",
+        "params": {
+          "image": "",
+          "badgeSize": 48,
+          "accountName": "InkPress · 排版工作台",
+          "volText": "No.001 · 刊物手记",
+          "stamp": "样",
+          "statement1": "原创整理 · 引用素材均已注明出处",
+          "statement2": "仅供学习交流 · 如有不妥请联系删除",
+          "ctaTag": "互动口令",
+          "ctaPrefix": "后台回复「",
+          "keyword": "排版",
+          "ctaSuffix": "」领本期组件清单",
+          "accentColor": "#0F172A",
+          "sageInk": "#4A5A46",
+          "brownInk": "#7D5632",
+          "paperColor": "#FBF7EF",
+          "inkColor": "#3E362E",
+          "mutedColor": "#64748B",
+          "borderColor": "#CBD5E1",
+          "dashColor": "#DFD6C7",
+          "hairColor": "#E8E1D5",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_748257e0",
+        "componentId": "signoff-inline",
+        "params": {
+          "credits": "主理 / 采编：编辑部",
+          "seal": "样",
+          "volume": "Vol.12",
+          "accentColor": "#0F172A",
+          "sageInk": "#4A5A46",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_e1452ce4",
+        "componentId": "credit-line",
+        "params": {
+          "text": "图 / 排版工作台 · 示例图库",
+          "index": "",
+          "source": "",
+          "align": "left",
+          "marginTop": 6,
+          "sageInk": "#4A5A46",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_2de5525c",
+        "componentId": "digest-badge",
+        "params": {
+          "text": "精选",
+          "align": "left",
+          "accentColor": "#0F172A",
+          "sageInk": "#4A5A46",
+          "bgColor": "#F1F5F9"
+        }
+      },
+      {
+        "uid": "blk_e312bbfc",
+        "componentId": "title-card",
+        "params": {
+          "kicker": "NIGHT READING · 夜刊",
+          "title": "在日常的缝隙里，把文字排成喜欢的样子",
+          "subtitle": "缓慢观察、认真记录，给每一个普通黄昏留一页纸的厚度。",
+          "author": "文 / 排版工作台",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "radius": 8,
+          "bgImage": "",
+          "bgHeight": 260,
+          "bgScrim": 0.62
+        }
+      },
+      {
+        "uid": "blk_338cab76",
+        "componentId": "section-heading",
+        "params": {
+          "index": "NIGHT · 01",
+          "sublabel": "QUIET HOUR",
+          "title": "把注意力还给手边的事",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "titleColor": "#1E293B",
+          "lineColor": "#3a3e3c",
+          "mutedColor": "#64748B",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "padY": 16,
+          "padX": 18
+        }
+      },
+      {
+        "uid": "blk_12fb6fb7",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "很多值得记住的瞬间，往往发生在一天的边缘。煮水等待沸腾的三分钟、傍晚阳台斜进来的半格光影，或者翻旧书时掉出来的一张车票。\n\n排版也是如此，==克制的留白和舒适的行距==，能让文字自己呼吸。",
+          "fontSize": 0,
+          "align": "left",
+          "textColor": "#1E293B",
+          "highlight": "line",
+          "highlightColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_85923d98",
+        "componentId": "step-card",
+        "params": {
+          "stepNo": "CHAPTER 01",
+          "title": "先确定文章的呼吸节奏",
+          "desc": "把长段落拆成三到四行一组，每隔两段留出一次视觉停顿，让手机屏幕上的阅读不至于压迫。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "badgeBg": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_e416b90b",
+        "componentId": "timeline-item",
+        "params": {
+          "time": "23:15 · 深夜电台",
+          "heading": "拐进巷口那家刚亮灯的面包房",
+          "detail": "刚出炉的碱水包带着麦香，店主在黑板上写下今日限定口味。顺手拍了一张门头的暖光。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "lineColor": "#3f4340",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_47b5fc2f",
+        "componentId": "info-card",
+        "params": {
+          "tag": "本期备忘 · NOTE",
+          "title": "拍摄与排版小贴士",
+          "items": "器材：随身卡片机 / 35mm 焦段\n色调：暖纸底 + 低饱和自然光\n建议：单张图片宽度控制在 1080px 以内",
+          "bgColor": "#F1F5F9",
+          "accentColor": "#0F172A",
+          "borderStyle": "solid"
+        }
+      },
+      {
+        "uid": "blk_289208f9",
+        "componentId": "quote-highlight",
+        "params": {
+          "quote": "生活不是用来赶路的清单，\n而是允许自己停下来看清微光的瞬间。",
+          "source": "—— 《日常手帖》",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "quoteColor": "#f3efe6",
+          "sourceColor": "#9c988e",
+          "align": "center",
+          "bgImage": "",
+          "bgHeight": 220,
+          "bgScrim": 0.6
+        }
+      },
+      {
+        "uid": "blk_b8d1e5e1",
+        "componentId": "citation-block",
+        "params": {
+          "label": "摘录",
+          "content": "好的版式像一扇干净的窗，读者透过它直接看见文字里的风景，而不会先被窗户本身的雕花抢走视线。",
+          "author": "来自 排版手记",
+          "bgColor": "#F1F5F9"
+        }
+      },
+      {
+        "uid": "blk_b846c66a",
+        "componentId": "image-text-card",
+        "params": {
+          "image": "",
+          "caption": "图 01 / 午后窗台上的鼠尾草与旧书",
+          "note": "光线从侧窗斜照进来时，纸面会呈现出温和的颗粒感。",
+          "radius": 4,
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_b8df591c",
+        "componentId": "pure-image",
+        "params": {
+          "image": "",
+          "widthPercent": 100,
+          "radius": 8,
+          "caption": "记录于秋日午后",
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_32cdc4b1",
+        "componentId": "chapter-gif",
+        "params": {
+          "style": "sage_leaf",
+          "number": "1",
+          "subtitle": "CHAPTER",
+          "title": "清晨的一杯热茶",
+          "size": 76,
+          "image": ""
+        }
+      },
+      {
+        "uid": "blk_72efa4d6",
+        "componentId": "motion-divider",
+        "params": {
+          "image": "",
+          "width": 220,
+          "hint": ""
+        }
+      },
+      {
+        "uid": "blk_4096aa58",
+        "componentId": "static-divider",
+        "params": {
+          "symbol": "· · ·",
+          "label": "",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_399987ec",
+        "componentId": "follow-card",
+        "params": {
+          "image": "",
+          "accountName": "InkPress · 排版工作台",
+          "slogan": "每周分享排版灵感、生活切片与温柔设计",
+          "ctaText": "星标夜刊 · 愿每晚都有安稳字句",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "ctaBg": "#191c1b",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8,
+          "bgImage": "",
+          "bgHeight": 200,
+          "bgScrim": 0.6
+        }
+      }
+    ],
+    "wordCount": 2798,
+    "createdAt": 1795246881102,
+    "updatedAt": 1795246881102
+  },
+  {
+    "id": "armwq3jhs4z0jp",
+    "title": "核查存档-1795246713456",
+    "mode": "wechat",
+    "templateId": "workbench",
+    "blocks": [
+      {
+        "uid": "blk_27508c6d",
+        "componentId": "title-card",
+        "params": {
+          "kicker": "VOL. 14 · 生活散记",
+          "title": "在日常的缝隙里，把文字排成喜欢的样子",
+          "subtitle": "缓慢观察、认真记录，给每一个普通黄昏留一页纸的厚度。",
+          "author": "文 / 排版工作台",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "radius": 8,
+          "bgImage": "",
+          "bgHeight": 260,
+          "bgScrim": 0.62
+        }
+      },
+      {
+        "uid": "blk_a7ee8c13",
+        "componentId": "section-heading",
+        "params": {
+          "index": "01",
+          "sublabel": "PART ONE",
+          "title": "把注意力还给手边的事",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "titleColor": "#1E293B",
+          "lineColor": "#e2ddd0",
+          "mutedColor": "#64748B",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "padY": 2,
+          "padX": 0
+        }
+      },
+      {
+        "uid": "blk_9aa1f89f",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "很多值得记住的瞬间，往往发生在一天的边缘。煮水等待沸腾的三分钟、傍晚阳台斜进来的半格光影，或者翻旧书时掉出来的一张车票。\n\n排版也是如此，==克制的留白和舒适的行距==，能让文字自己呼吸。",
+          "fontSize": 0,
+          "align": "left",
+          "textColor": "#1E293B",
+          "highlight": "line",
+          "highlightColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_8b0bcbb5",
+        "componentId": "step-card",
+        "params": {
+          "stepNo": "STEP 01",
+          "title": "先确定文章的呼吸节奏",
+          "desc": "把长段落拆成三到四行一组，每隔两段留出一次视觉停顿，让手机屏幕上的阅读不至于压迫。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "badgeBg": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_830f0dad",
+        "componentId": "timeline-item",
+        "params": {
+          "time": "17:30 · 傍晚散步",
+          "heading": "拐进巷口那家刚亮灯的面包房",
+          "detail": "刚出炉的碱水包带着麦香，店主在黑板上写下今日限定口味。顺手拍了一张门头的暖光。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "lineColor": "#e2ddd0",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_8e72bf33",
+        "componentId": "info-card",
+        "params": {
+          "tag": "本期备忘 · NOTE",
+          "title": "拍摄与排版小贴士",
+          "items": "器材：随身卡片机 / 35mm 焦段\n色调：暖纸底 + 低饱和自然光\n建议：单张图片宽度控制在 1080px 以内",
+          "bgColor": "#F1F5F9",
+          "accentColor": "#0F172A",
+          "borderStyle": "solid"
+        }
+      },
+      {
+        "uid": "blk_928e905f",
+        "componentId": "quote-highlight",
+        "params": {
+          "quote": "生活不是用来赶路的清单，\n而是允许自己停下来看清微光的瞬间。",
+          "source": "—— 《日常手帖》",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "quoteColor": "#30332e",
+          "sourceColor": "#8a8e84",
+          "align": "center",
+          "bgImage": "",
+          "bgHeight": 220,
+          "bgScrim": 0.6
+        }
+      },
+      {
+        "uid": "blk_a59aa0a4",
+        "componentId": "citation-block",
+        "params": {
+          "label": "摘录",
+          "content": "好的版式像一扇干净的窗，读者透过它直接看见文字里的风景，而不会先被窗户本身的雕花抢走视线。",
+          "author": "来自 排版手记",
+          "bgColor": "#F1F5F9"
+        }
+      },
+      {
+        "uid": "blk_391c04ee",
+        "componentId": "image-text-card",
+        "params": {
+          "image": "",
+          "caption": "图 01 / 午后窗台上的鼠尾草与旧书",
+          "note": "光线从侧窗斜照进来时，纸面会呈现出温和的颗粒感。",
+          "radius": 4,
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_27b56357",
+        "componentId": "pure-image",
+        "params": {
+          "image": "",
+          "widthPercent": 100,
+          "radius": 8,
+          "caption": "记录于秋日午后",
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_f36b248c",
+        "componentId": "chapter-gif",
+        "params": {
+          "style": "sage_leaf",
+          "number": "1",
+          "subtitle": "CHAPTER",
+          "title": "清晨的一杯热茶",
+          "size": 76,
+          "image": ""
+        }
+      },
+      {
+        "uid": "blk_145cbe08",
+        "componentId": "motion-divider",
+        "params": {
+          "image": "",
+          "width": 220,
+          "hint": ""
+        }
+      },
+      {
+        "uid": "blk_954dac1a",
+        "componentId": "static-divider",
+        "params": {
+          "symbol": "· · ·",
+          "label": "",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_7550a513",
+        "componentId": "follow-card",
+        "params": {
+          "image": "",
+          "accountName": "InkPress · 排版工作台",
+          "slogan": "每周分享排版灵感、生活切片与温柔设计",
+          "ctaText": "点个关注 · 设为星标不错过每次更新",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "ctaBg": "#eef4e8",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8,
+          "bgImage": "",
+          "bgHeight": 200,
+          "bgScrim": 0.6
+        }
+      },
+      {
+        "uid": "blk_97ea6938",
+        "componentId": "end-signoff",
+        "params": {
+          "credits": "文字 / 编辑部\n排版 / InkPress 工作台\n图源 / 示例素材库",
+          "date": "2026 · 冬",
+          "seal": "完",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_fdc4c4ca",
+        "componentId": "sticker-block",
+        "params": {
+          "image": "at1jstn",
+          "size": 96,
+          "padTop": 18,
+          "padBottom": 18,
+          "align": "center",
+          "caption": ""
+        }
+      },
+      {
+        "uid": "blk_76e4997a",
+        "componentId": "chapter-serif",
+        "params": {
+          "number": "01",
+          "total": "",
+          "title": "先把今天看清楚",
+          "subtitle": "CHAPTER",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_dc32ff27",
+        "componentId": "chapter-frame",
+        "params": {
+          "number": "01",
+          "total": "",
+          "title": "街角的灯",
+          "sublabel": "STREET",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_3f4f6ab4",
+        "componentId": "chapter-dot",
+        "params": {
+          "number": "1",
+          "total": "",
+          "title": "先喝一口温水",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_c348c64d",
+        "componentId": "chapter-ink",
+        "params": {
+          "number": "壹",
+          "total": "",
+          "title": "有些书是用来陪夜的",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_b6d85d2e",
+        "componentId": "chapter-geo",
+        "params": {
+          "number": "01",
+          "total": "",
+          "title": "一片湖的安静",
+          "coord": "N30°15′ · E120°09′",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_dde61de9",
+        "componentId": "margin-note",
+        "params": {
+          "text": "留白不是空，是给读者留的座位。",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_d4f6a5f1",
+        "componentId": "stamp-life",
+        "params": {
+          "glyph": "☀",
+          "text": "今日 · 晴 · 宜慢",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_e36ce845",
+        "componentId": "night-meter",
+        "params": {
+          "minutes": "6",
+          "text": "夜读 · 把灯调暗一点",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_f9de653e",
+        "componentId": "geo-coord",
+        "params": {
+          "coord": "N30°15′ E120°09′",
+          "alt": "海拔 12m · 湖岸",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_d083cbd0",
+        "componentId": "city-transit",
+        "params": {
+          "time": "18:40",
+          "line": "地铁 2 号线",
+          "weather": "晴",
+          "accentColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_4b5f7c75",
+        "componentId": "image-hero-card",
+        "params": {
+          "image": "",
+          "kicker": "FEATURE · 专题",
+          "title": "在画面的深处，读到文字",
+          "subtitle": "背景是图，文字浮于其上，遮罩让两者都清晰。",
+          "height": 240,
+          "align": "left",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_65812df3",
+        "componentId": "chapter-hero",
+        "params": {
+          "image": "",
+          "number": "01",
+          "total": "",
+          "title": "出发，向山海",
+          "height": 180
+        }
+      },
+      {
+        "uid": "blk_37cf200a",
+        "componentId": "capsule-badge",
+        "params": {
+          "text": "DAILY NOTES · 生活手记",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_cef980fe",
+        "componentId": "date-weather",
+        "params": {
+          "date": "📅 NOV · 初冬随笔",
+          "weather": "☀️ 晴 · 16°C",
+          "mood": "☕ 宜慢煮热茶",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_00efb975",
+        "componentId": "archive-masthead",
+        "params": {
+          "masthead": "WARM LIVING ARCHIVE · 温暖生活志",
+          "volume": "VOL. 12",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_7f89c4e8",
+        "componentId": "lead-quote",
+        "params": {
+          "content": "把日子过慢一点，去留意清晨杯沿升起的热气、傍晚风吹过窗纱的弧度，以及那些微小却笃定的日常瞬间。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_364a5c3e",
+        "componentId": "chapter-kicker",
+        "params": {
+          "kicker": "PART ONE · MORNING ROUTINE",
+          "title": "让阳光比手机屏幕更早唤醒你",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_d1b9906f",
+        "componentId": "chapter-bracket",
+        "params": {
+          "label": "壹 · 器物里的温度",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9"
+        }
+      },
+      {
+        "uid": "blk_77dfc0be",
+        "componentId": "recommend-card",
+        "params": {
+          "name": "🕯️ 手工大豆蜡木芯香薰蜡烛",
+          "rating": "私藏爱用 ★★★★★",
+          "desc": "木质烛芯点燃时会有轻微的壁炉柴火噼啪声，前调是清冽的佛手柑，后调慢慢沉入温暖的雪松与檀木，非常适合雨天夜读时点亮。",
+          "scene": "💡 适用场景：睡前阅读 / 居家办公 / 冬日独处",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_0e40e2ef",
+        "componentId": "spec-card",
+        "params": {
+          "title": "☕ 今日手冲记录 · 埃塞俄比亚日晒耶加",
+          "rows": "粉水比例：15g 粉 : 225ml 水 (1:15)\n冲煮水温：91°C（浅中烘）\n风味主调：柑橘 · 茉莉花香 · 蜂蜜尾韵",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_1e6c9a01",
+        "componentId": "polaroid-frame",
+        "params": {
+          "image": "",
+          "caption": "▲ 午后三点，阳光刚好斜照在胡桃木餐桌上",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B",
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_b41600d7",
+        "componentId": "dual-image-grid",
+        "params": {
+          "imageLeft": "",
+          "imageRight": "",
+          "captionLeft": "晨间窗台一角",
+          "captionRight": "新入手的粗陶杯",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B",
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_d5d47b93",
+        "componentId": "qa-bubbles",
+        "params": {
+          "question": "总是觉得下班回家后时间过得飞快，怎么才能拥有充实的夜晚？",
+          "answer": "先从“进门后半小时不坐进沙发刷手机”开始。冲个热水澡、换上舒服的家居服，把工作与生活的界限先用仪式感切开。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "paperColor": "#FFFDF9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "softColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_6e76030b",
+        "componentId": "before-after",
+        "params": {
+          "beforeLabel": "✕ 过去的周末",
+          "afterLabel": "✓ 现在的周末",
+          "before": "报复性熬夜到凌晨两点，第二天中午醒来头昏脑胀，在自责中度过周日下午。",
+          "after": "周六早上九点去逛早市买鲜花，下午留出两小时泡茶看书，周一清晨依然神清气爽。",
+          "accentColor": "#0F172A",
+          "oldColor": "#B8ACA0",
+          "oldBg": "#F7F3EE",
+          "oldText": "#7A6F64",
+          "bgColor": "#F1F5F9",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_95b6b61f",
+        "componentId": "routine-timeline",
+        "params": {
+          "title": "🕰️ 我的晚间松弛时间轴（21:00 - 23:00）",
+          "entries": "21:00｜调暗客厅主灯，只留一盏 2700K 暖黄落地灯。\n21:30｜将手机放在客厅充电，带一本纸质书进卧室。\n22:30｜涂护手霜，听着白噪音雨声安然入睡。",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_22449dc1",
+        "componentId": "comment-signoff",
+        "params": {
+          "prompt": "💬 今日留言小互动",
+          "invite": "最近有什么让你觉得“生活真美好”的微小瞬间？\n欢迎在评论区告诉我，我们一起收集日常里的微光。",
+          "signoff": "撰文 & 排版 / InkPress · 感谢你的每一次阅读与「在看」",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_fb335da3",
+        "componentId": "svg-envelope",
+        "params": {
+          "heading": "✦ 今日生活寄语 ✦",
+          "line1": "“允许一切发生，",
+          "line2": "像午后的树影接纳每一阵微风。”",
+          "foot": "— 感谢你读到这里 · 祝今天愉快 —",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_1846e7db",
+        "componentId": "svg-lamp",
+        "params": {
+          "hint1": "夜深了，",
+          "hint2": "点击拉绳，留一盏暖灯",
+          "nightTitle": "🌙 2700K 晚安电台",
+          "night1": "把今天的疲惫留在门外，",
+          "night2": "愿你今夜有个温暖的好梦。",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "glowColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_0ceadc5a",
+        "componentId": "svg-album",
+        "params": {
+          "hint": "⇄ 左右滑动翻阅 · 本周胶片生活碎片",
+          "image1": "",
+          "image2": "",
+          "image3": "",
+          "title1": "01 · 街角胡桃木咖啡馆",
+          "title2": "02 · 早市五元一束的洋甘菊",
+          "title3": "03 · 周末午后的枕边书",
+          "desc1": "靠窗的位置刚好能看见梧桐叶落下的轨迹，热拿铁的拉花很扎实。",
+          "desc2": "插在空的果酱玻璃瓶里，整个书房都弥漫着淡淡的青草苹果香。",
+          "desc3": "重读旧书就像与老友重逢，空白处的铅笔批注记录着三年前的心境。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_2a55892d",
+        "componentId": "svg-fortune",
+        "params": {
+          "title": "✨ 今日生活灵感签 · 宜独处充电 ✨",
+          "line": "“去散步吧，不戴耳机，听听风吹过树叶的声音。”",
+          "foot": "幸运小物：木质调护手霜 / 热焙乌龙茶",
+          "coverText": "🎁 点击抽取你的今日生活签",
+          "coverSub": "TAP TO REVEAL TODAY'S INSPIRATION",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_58b41ceb",
+        "componentId": "svg-coffee",
+        "params": {
+          "caption": "TAKE A SLOW BREAK",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_9af3c516",
+        "componentId": "svg-checklist",
+        "params": {
+          "title": "✦ 今日松弛感微习惯（点击圆圈打卡）",
+          "item1": "起床后先喝一杯温水，不急着看消息",
+          "item2": "傍晚散步 20 分钟，抬头看看晚霞",
+          "item3": "23:00 前放下手机，读几页喜欢的闲书",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_5c5aa87e",
+        "componentId": "seal-badge",
+        "params": {
+          "text": "二十四节气 · 霜降",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "radius": 3
+        }
+      },
+      {
+        "uid": "blk_b60c11ff",
+        "componentId": "axis-title",
+        "params": {
+          "title": "秋深露重，宜烹老白茶",
+          "sublabel": "",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_0f08a8ac",
+        "componentId": "trio-card",
+        "params": {
+          "label": "— 霜降三候 —",
+          "node1": "一候豺乃祭兽",
+          "node2": "二候草木黄落",
+          "node3": "三候蛰虫咸俯",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B"
+        }
+      },
+      {
+        "uid": "blk_5184dd3b",
+        "componentId": "digest-masthead",
+        "params": {
+          "masthead": "WEEKLY DIGEST · 灵感周刊",
+          "volume": "VOL. 88",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_1d402979",
+        "componentId": "digest-entry",
+        "params": {
+          "tag": "",
+          "title": "《如何建立个人的数字花园与长期知识复利》",
+          "reason": "摒弃传统的文件夹层级分类，用双向链接与主题地图让零散笔记在三年后依然能产生连接。",
+          "accentColor": "#0F172A",
+          "secondaryColor": "#2563EB",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_3d941884",
+        "componentId": "muji-note",
+        "params": {
+          "text": "物之美，在于用之久",
+          "height": 180,
+          "mutedColor": "#64748B",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_4e883e47",
+        "componentId": "linen-card",
+        "params": {
+          "title": "",
+          "content": "少一点物，多一点空。收纳不是把东西藏起来，是给每件物留一个固定的家。",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "textColor": "#1E293B",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_6e19b62f",
+        "componentId": "outro-question",
+        "params": {
+          "text": "今天哪一个小瞬间，值得被记录下来？",
+          "fontSize": 14,
+          "inkColor": "#3E362E"
+        }
+      },
+      {
+        "uid": "blk_3f677ecf",
+        "componentId": "brand-outro-card",
+        "params": {
+          "image": "",
+          "badgeSize": 48,
+          "accountName": "InkPress · 排版工作台",
+          "volText": "No.001 · 刊物手记",
+          "stamp": "样",
+          "statement1": "原创整理 · 引用素材均已注明出处",
+          "statement2": "仅供学习交流 · 如有不妥请联系删除",
+          "ctaTag": "互动口令",
+          "ctaPrefix": "后台回复「",
+          "keyword": "排版",
+          "ctaSuffix": "」领本期组件清单",
+          "accentColor": "#0F172A",
+          "sageInk": "#4A5A46",
+          "brownInk": "#7D5632",
+          "paperColor": "#FBF7EF",
+          "inkColor": "#3E362E",
+          "mutedColor": "#64748B",
+          "borderColor": "#CBD5E1",
+          "dashColor": "#DFD6C7",
+          "hairColor": "#E8E1D5",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_fcf0fde6",
+        "componentId": "signoff-inline",
+        "params": {
+          "credits": "主理 / 采编：编辑部",
+          "seal": "样",
+          "volume": "Vol.12",
+          "accentColor": "#0F172A",
+          "sageInk": "#4A5A46",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_7f732ff6",
+        "componentId": "credit-line",
+        "params": {
+          "text": "图 / 排版工作台 · 示例图库",
+          "index": "",
+          "source": "",
+          "align": "left",
+          "marginTop": 6,
+          "sageInk": "#4A5A46",
+          "mutedColor": "#64748B"
+        }
+      },
+      {
+        "uid": "blk_5ac77e34",
+        "componentId": "digest-badge",
+        "params": {
+          "text": "精选",
+          "align": "left",
+          "accentColor": "#0F172A",
+          "sageInk": "#4A5A46",
+          "bgColor": "#F1F5F9"
+        }
+      },
+      {
+        "uid": "blk_c246ad4f",
+        "componentId": "title-card",
+        "params": {
+          "kicker": "NIGHT READING · 夜刊",
+          "title": "在日常的缝隙里，把文字排成喜欢的样子",
+          "subtitle": "缓慢观察、认真记录，给每一个普通黄昏留一页纸的厚度。",
+          "author": "文 / 排版工作台",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "radius": 8,
+          "bgImage": "",
+          "bgHeight": 260,
+          "bgScrim": 0.62
+        }
+      },
+      {
+        "uid": "blk_03ba657c",
+        "componentId": "section-heading",
+        "params": {
+          "index": "NIGHT · 01",
+          "sublabel": "QUIET HOUR",
+          "title": "把注意力还给手边的事",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "titleColor": "#1E293B",
+          "lineColor": "#3a3e3c",
+          "mutedColor": "#64748B",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "padY": 16,
+          "padX": 18
+        }
+      },
+      {
+        "uid": "blk_4b5b5048",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "很多值得记住的瞬间，往往发生在一天的边缘。煮水等待沸腾的三分钟、傍晚阳台斜进来的半格光影，或者翻旧书时掉出来的一张车票。\n\n排版也是如此，==克制的留白和舒适的行距==，能让文字自己呼吸。",
+          "fontSize": 0,
+          "align": "left",
+          "textColor": "#1E293B",
+          "highlight": "line",
+          "highlightColor": "#0F172A"
+        }
+      },
+      {
+        "uid": "blk_407bea13",
+        "componentId": "step-card",
+        "params": {
+          "stepNo": "CHAPTER 01",
+          "title": "先确定文章的呼吸节奏",
+          "desc": "把长段落拆成三到四行一组，每隔两段留出一次视觉停顿，让手机屏幕上的阅读不至于压迫。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "badgeBg": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_e7026e6b",
+        "componentId": "timeline-item",
+        "params": {
+          "time": "23:15 · 深夜电台",
+          "heading": "拐进巷口那家刚亮灯的面包房",
+          "detail": "刚出炉的碱水包带着麦香，店主在黑板上写下今日限定口味。顺手拍了一张门头的暖光。",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "lineColor": "#3f4340",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8
+        }
+      },
+      {
+        "uid": "blk_b76ce77f",
+        "componentId": "info-card",
+        "params": {
+          "tag": "本期备忘 · NOTE",
+          "title": "拍摄与排版小贴士",
+          "items": "器材：随身卡片机 / 35mm 焦段\n色调：暖纸底 + 低饱和自然光\n建议：单张图片宽度控制在 1080px 以内",
+          "bgColor": "#F1F5F9",
+          "accentColor": "#0F172A",
+          "borderStyle": "solid"
+        }
+      },
+      {
+        "uid": "blk_9c92698d",
+        "componentId": "quote-highlight",
+        "params": {
+          "quote": "生活不是用来赶路的清单，\n而是允许自己停下来看清微光的瞬间。",
+          "source": "—— 《日常手帖》",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "borderColor": "#CBD5E1",
+          "quoteColor": "#f3efe6",
+          "sourceColor": "#9c988e",
+          "align": "center",
+          "bgImage": "",
+          "bgHeight": 220,
+          "bgScrim": 0.6
+        }
+      },
+      {
+        "uid": "blk_4ca194aa",
+        "componentId": "citation-block",
+        "params": {
+          "label": "摘录",
+          "content": "好的版式像一扇干净的窗，读者透过它直接看见文字里的风景，而不会先被窗户本身的雕花抢走视线。",
+          "author": "来自 排版手记",
+          "bgColor": "#F1F5F9"
+        }
+      },
+      {
+        "uid": "blk_63fe841f",
+        "componentId": "image-text-card",
+        "params": {
+          "image": "",
+          "caption": "图 01 / 午后窗台上的鼠尾草与旧书",
+          "note": "光线从侧窗斜照进来时，纸面会呈现出温和的颗粒感。",
+          "radius": 4,
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_aa8ed5f2",
+        "componentId": "pure-image",
+        "params": {
+          "image": "",
+          "widthPercent": 100,
+          "radius": 8,
+          "caption": "记录于秋日午后",
+          "credit": ""
+        }
+      },
+      {
+        "uid": "blk_bbe83024",
+        "componentId": "chapter-gif",
+        "params": {
+          "style": "sage_leaf",
+          "number": "1",
+          "subtitle": "CHAPTER",
+          "title": "清晨的一杯热茶",
+          "size": 76,
+          "image": ""
+        }
+      },
+      {
+        "uid": "blk_c1614ca6",
+        "componentId": "motion-divider",
+        "params": {
+          "image": "",
+          "width": 220,
+          "hint": ""
+        }
+      },
+      {
+        "uid": "blk_c057c70d",
+        "componentId": "static-divider",
+        "params": {
+          "symbol": "· · ·",
+          "label": "",
+          "accentColor": "#0F172A",
+          "borderColor": "#CBD5E1"
+        }
+      },
+      {
+        "uid": "blk_2acd3e41",
+        "componentId": "follow-card",
+        "params": {
+          "image": "",
+          "accountName": "InkPress · 排版工作台",
+          "slogan": "每周分享排版灵感、生活切片与温柔设计",
+          "ctaText": "星标夜刊 · 愿每晚都有安稳字句",
+          "accentColor": "#0F172A",
+          "bgColor": "#F1F5F9",
+          "ctaBg": "#191c1b",
+          "borderColor": "#CBD5E1",
+          "titleColor": "#1E293B",
+          "textColor": "#1E293B",
+          "radius": 8,
+          "bgImage": "",
+          "bgHeight": 200,
+          "bgScrim": 0.6
+        }
+      }
+    ],
+    "wordCount": 2798,
+    "createdAt": 1795246713796,
+    "updatedAt": 1795246713796
+  },
+  {
+    "id": "armwik1pyfdxyy",
+    "title": "技术的进步很少以轰鸣的方式到来，它更像潮水，悄悄漫过生活",
+    "mode": "wechat",
+    "templateId": "workbench",
+    "blocks": [
+      {
+        "uid": "blk_dc0fe53f",
+        "componentId": "image-hero-card",
+        "params": {
+          "image": "ah2roi4",
+          "kicker": "TECH · 前沿",
+          "title": "当算法开始理解日常",
+          "subtitle": "从推荐到生成，技术正在重写我们与信息相处的方式。",
+          "height": 240,
+          "align": "left",
+          "radius": 10
+        }
+      },
+      {
+        "uid": "blk_9acedaad",
+        "componentId": "motion-divider",
+        "params": {
+          "image": "a1yc7e5r",
+          "width": 220,
+          "hint": ""
+        }
+      },
+      {
+        "uid": "blk_872e0498",
+        "componentId": "motion-divider",
+        "params": {
+          "image": "a1yc7e5r",
+          "width": 220,
+          "hint": ""
+        }
+      },
+      {
+        "uid": "blk_cd094068",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "技术的进步很少以轰鸣的方式到来，它更像潮水，悄悄漫过生活的堤岸。等你察觉时，习惯已经被改写。",
+          "fontSize": 15,
+          "align": "justify",
+          "textColor": "#1f2937",
+          "highlight": "line",
+          "highlightColor": "#8C6239"
+        }
+      },
+      {
+        "uid": "blk_6160f36a",
+        "componentId": "chapter-serif",
+        "params": {
+          "number": "01",
+          "title": "理解，从数据开始",
+          "subtitle": "CHAPTER",
+          "accentColor": "#2563eb"
+        }
+      },
+      {
+        "uid": "blk_573d7f53",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "模型并不「懂」世界，它只是见过足够多的世界。规模带来涌现，涌现带来惊喜，也带来需要被审视的边界。",
+          "fontSize": 15,
+          "align": "justify",
+          "textColor": "#1f2937",
+          "highlight": "line",
+          "highlightColor": "#8C6239"
+        }
+      },
+      {
+        "uid": "blk_21e3d5b2",
+        "componentId": "info-card",
+        "params": {
+          "tag": "TECH NOTE",
+          "title": "三个观察",
+          "items": "算力：成本曲线持续下探\n交互：从点击走向对话\n信任：可解释性成为新基建",
+          "bgColor": "#eef2ff",
+          "accentColor": "#2563eb",
+          "borderStyle": "solid"
+        }
+      },
+      {
+        "uid": "blk_18eb63da",
+        "componentId": "quote-highlight",
+        "params": {
+          "quote": "好的技术，是让人更像一个人在生活。",
+          "source": "—— 科技手帖",
+          "accentColor": "#2563eb",
+          "bgColor": "#fbfaf6",
+          "borderColor": "#e2ddd0",
+          "quoteColor": "#30332e",
+          "sourceColor": "#8a8e84",
+          "align": "center",
+          "bgImage": "",
+          "bgHeight": 220,
+          "bgScrim": 0.6
+        }
+      },
+      {
+        "uid": "blk_4f8391da",
+        "componentId": "static-divider",
+        "params": {
+          "symbol": "—",
+          "label": "",
+          "accentColor": "#2563eb"
+        }
+      },
+      {
+        "uid": "blk_76751840",
+        "componentId": "follow-card",
+        "params": {
+          "image": "",
+          "accountName": "InkPress · 排版工作台",
+          "slogan": "每周分享排版灵感、生活切片与温柔设计",
+          "ctaText": "关注 · 看懂下一次浪潮",
+          "accentColor": "#2563eb",
+          "bgColor": "#fbfaf6",
+          "ctaBg": "#eef4e8",
+          "borderColor": "#e2ddd0",
+          "titleColor": "#30332e",
+          "textColor": "#5c6057",
+          "radius": 10,
+          "bgImage": "",
+          "bgHeight": 200,
+          "bgScrim": 0.6
+        }
+      }
+    ],
+    "wordCount": 256,
+    "createdAt": 1794790708647,
+    "updatedAt": 1794790708647
+  },
+  {
+    "id": "armwewg44q21ew",
+    "title": "IA 实测长文",
+    "mode": "wechat",
+    "templateId": "minimal-editorial",
+    "blocks": [
+      {
+        "uid": "blk_539c807f",
+        "componentId": "title-card",
+        "params": {
+          "kicker": "ISSUE · 留白编辑",
+          "title": "把文字排成喜欢的样子",
+          "subtitle": "",
+          "author": "文 / InkPress",
+          "accentColor": "#262626",
+          "bgColor": "#ffffff",
+          "borderColor": "#e5e5e3",
+          "titleColor": "#1d1d1f",
+          "textColor": "#8c8c88",
+          "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+          "radius": 2
+        }
+      },
+      {
+        "uid": "blk_d52f928c",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "清晨的第一杯水\n我们总以为生活要等到某个大时刻才值得记录。其实不然。",
+          "fontSize": 15,
+          "align": "left",
+          "textColor": "#4a4a4c"
+        }
+      },
+      {
+        "uid": "blk_ffaad65b",
+        "componentId": "quote-highlight",
+        "params": {
+          "quote": "生活不是用来赶路的清单。",
+          "source": "",
+          "accentColor": "#262626",
+          "bgColor": "#ffffff",
+          "borderColor": "#e5e5e3",
+          "quoteColor": "#1d1d1f",
+          "sourceColor": "#8c8c88",
+          "align": "center"
+        }
+      },
+      {
+        "uid": "blk_24ec093e",
+        "componentId": "body-paragraph",
+        "params": {
+          "content": "城市的那一段路\n地铁口的风、便利店的灯、拐角那只猫。",
+          "fontSize": 15,
+          "align": "left",
+          "textColor": "#4a4a4c"
+        }
+      },
+      {
+        "uid": "blk_21a66b37",
+        "componentId": "end-signoff",
+        "params": {
+          "credits": "整理 / InkPress 工作台\n版式 / 留白编辑",
+          "date": "2026 · 刊印",
+          "seal": "完",
+          "accentColor": "#262626"
+        }
+      }
+    ],
+    "wordCount": 119,
+    "createdAt": 1794569670890,
+    "updatedAt": 1794569670890
+  }
+]

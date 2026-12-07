@@ -1,0 +1,25 @@
+# Local runtime data (documents, canvas state, uploads, custom templates)
+/app/data/
+
+# Backup & local secrets
+*.bak
+*.bak-*
+*.local.json
+.env
+.env.*
+
+# Logs & exports
+exports/
+*.log
+
+# OS / IDE / dependencies
+.DS_Store
+Thumbs.db
+node_modules/
+.idea/
+.vscode/
+
+# Local agent runtime state
+.agent/
+**/.agent/
+

@@ -1,0 +1,19 @@
+# 黄金快照必须逐字节保存，禁止换行转换
+app/tests/golden.json -text
+app/tests/golden-legacy-engine.mjs -text
+app/tests/golden-m0b-export.json -text
+app/tests/golden-m0b-af-fixtures.json -text
+app/tests/legacy/** -text
+app/tests/fixtures/** -text
+
+# 统一源码换行：LF（二进制自动跳过）
+* text=auto eol=lf
+*.bat text eol=crlf
+
+# 全局规则之后重申例外：最后匹配生效，保证 golden / 夹具 / legacy 逐字节不变
+app/tests/golden.json -text
+app/tests/golden-legacy-engine.mjs -text
+app/tests/golden-m0b-export.json -text
+app/tests/golden-m0b-af-fixtures.json -text
+app/tests/legacy/** -text
+app/tests/fixtures/** -text

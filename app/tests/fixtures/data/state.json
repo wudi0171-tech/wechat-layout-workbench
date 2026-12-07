@@ -1,0 +1,154 @@
+{
+  "blocks": [
+    {
+      "uid": "blk_396f724d",
+      "componentId": "title-card",
+      "params": {
+        "kicker": "TRAVELOGUE · 风物旅记",
+        "title": "在日常的缝隙里，把文字排成喜欢的样子",
+        "subtitle": "",
+        "author": "文 / 排版工作台",
+        "accentColor": "#287a72",
+        "bgColor": "#f4f8f6",
+        "borderColor": "#cbe0dc",
+        "titleColor": "#1f3634",
+        "textColor": "#668480",
+        "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+        "radius": 10,
+        "bgImage": "",
+        "bgHeight": 260,
+        "bgScrim": 0.62,
+        "image": "a1wjppas"
+      }
+    },
+    {
+      "uid": "blk_c04c6f4c",
+      "componentId": "body-paragraph",
+      "params": {
+        "content": "很多值得记住的瞬间，往往发生在一天的边缘。煮水等待沸腾的三分钟、傍晚阳台斜进来的半格光影，或者翻旧书时掉出来的一张车票。",
+        "fontSize": 15,
+        "align": "left",
+        "textColor": "#324442",
+        "highlight": "line",
+        "highlightColor": "#8C6239"
+      }
+    },
+    {
+      "uid": "blk_0c9cd462",
+      "componentId": "section-heading",
+      "params": {
+        "index": "01",
+        "sublabel": "PART 01",
+        "title": "把注意力还给手边的事",
+        "accentColor": "#287a72",
+        "bgColor": "#ffffff",
+        "titleColor": "#1d1d1f",
+        "lineColor": "#cbe0dc",
+        "mutedColor": "#668480",
+        "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+        "padY": 4,
+        "padX": 0
+      }
+    },
+    {
+      "uid": "blk_2739dbc3",
+      "componentId": "body-paragraph",
+      "params": {
+        "content": "我们常常急着把一件事做完，却很少认真看它正在发生的样子。如果每天留出十五分钟不做任何计划，只是去洗一只杯子、整理桌角，节奏就会慢慢回到自己手里。",
+        "fontSize": 15,
+        "align": "left",
+        "textColor": "#324442",
+        "highlight": "line",
+        "highlightColor": "#8C6239"
+      }
+    },
+    {
+      "uid": "blk_2fbbb29c",
+      "componentId": "quote-highlight",
+      "params": {
+        "quote": "生活不是用来赶路的清单，而是允许自己停下来看清微光的瞬间。",
+        "source": "—— 《日常手帖》",
+        "accentColor": "#287a72",
+        "bgColor": "#f4f8f6",
+        "borderColor": "#cbe0dc",
+        "quoteColor": "#1f3634",
+        "sourceColor": "#668480",
+        "align": "center",
+        "bgImage": "",
+        "bgHeight": 220,
+        "bgScrim": 0.6
+      }
+    },
+    {
+      "uid": "blk_8ce2b708",
+      "componentId": "section-heading",
+      "params": {
+        "index": "02",
+        "sublabel": "PART 02",
+        "title": "给长文字留出呼吸的缝隙",
+        "accentColor": "#287a72",
+        "bgColor": "#ffffff",
+        "titleColor": "#1d1d1f",
+        "lineColor": "#cbe0dc",
+        "mutedColor": "#668480",
+        "titleFont": "Songti SC, Noto Serif CJK SC, Source Han Serif SC, STSong, Georgia, serif",
+        "padY": 4,
+        "padX": 0
+      }
+    },
+    {
+      "uid": "blk_4425f500",
+      "componentId": "body-paragraph",
+      "params": {
+        "content": "排版也是如此，把长段落拆成三到四行一组，每隔两段留出一次视觉停顿。克制的留白和舒适的行距，能让文字自己说话。",
+        "fontSize": 15,
+        "align": "left",
+        "textColor": "#324442",
+        "highlight": "line",
+        "highlightColor": "#8C6239"
+      }
+    },
+    {
+      "uid": "blk_cfbd25f4",
+      "componentId": "image-text-card",
+      "params": {
+        "image": "am6oaib",
+        "caption": "图 01 / 午后窗台上的鼠尾草与旧书",
+        "note": "光线从侧窗斜照进来时，纸面会呈现出温和的颗粒感。",
+        "radius": 4,
+        "credit": ""
+      }
+    },
+    {
+      "uid": "blk_cf8fcc20",
+      "componentId": "end-signoff",
+      "params": {
+        "credits": "整理 / InkPress 工作台\n版式 / 风物旅记",
+        "date": "2026 · 刊印",
+        "seal": "完",
+        "accentColor": "#287a72",
+        "borderColor": "#e2ddd0",
+        "mutedColor": "#8a8e84"
+      }
+    },
+    {
+      "uid": "blk_fec62d30",
+      "componentId": "sticker-block",
+      "params": {
+        "image": "aqxrrsy",
+        "size": 10000,
+        "padTop": 18,
+        "padBottom": 18,
+        "align": "center",
+        "caption": ""
+      }
+    }
+  ],
+  "mode": "wechat",
+  "lastTemplate": "brand-outro-compact",
+  "layout": {
+    "density": "B",
+    "whitespace": "immersive",
+    "darkPreview": false
+  }
+}

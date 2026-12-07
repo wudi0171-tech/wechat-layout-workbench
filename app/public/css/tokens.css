@@ -1,0 +1,420 @@
+/* ==========================================================================
+   设计令牌 v4 · Grove 弥散毛玻璃双态体系（晨光弥散 / 黑曜石暗黑）
+   - :root 保留画廊暖白保底字面值，保障旧版回归与无属性回退。
+   - 主题 1：:root[data-ui-theme="grove-light"]（晨光弥散毛玻璃，默认启用）
+   - 主题 2：:root[data-ui-theme="grove-dark"]（黑曜石暗黑毛玻璃，一键切换）
+   - 正文排版纸面（--c-paper）始终锁定日光白，与外壳明暗彻底隔离。
+   ========================================================================== */
+
+:root {
+  /* 颜色 · 中性（画廊暖白保底基底） */
+  --c-bg: #f6f5f2;
+  --c-bg-mesh: linear-gradient(180deg, #f8f7f4 0%, #f6f5f2 100%);
+  --c-surface: #ffffff;
+  --c-surface-2: #faf9f6;
+  --c-paper: #fcfbf8;
+  --c-stage-bg: #f1f0ec;
+  --c-line: rgba(28, 27, 24, 0.08);
+  --c-line-strong: rgba(28, 27, 24, 0.14);
+  --c-text: #1c1b18;
+  --c-text-2: #575651;
+  --c-text-3: #6e6d68;
+
+  /* 颜色 · 品牌 */
+  --brand-primary: #4f7a33;
+  --c-accent: var(--brand-primary, #4f7a33);
+  --c-accent-tint: color-mix(in srgb, var(--c-accent) 8%, var(--c-surface));
+  --c-accent-hover: color-mix(in srgb, var(--c-accent) 86%, #000000);
+  --c-accent-active: color-mix(in srgb, var(--c-accent) 76%, #000000);
+  --c-accent-ink: color-mix(in srgb, var(--c-accent) 82%, var(--c-text));
+  --c-accent-soft: color-mix(in srgb, var(--c-accent) 11%, transparent);
+  --c-accent-soft-strong: color-mix(in srgb, var(--c-accent) 16%, transparent);
+  --c-accent-border: color-mix(in srgb, var(--c-accent) 30%, transparent);
+  --c-accent-halo: color-mix(in srgb, var(--c-accent) 16%, transparent);
+  --c-on-accent: #ffffff;
+  --c-stamp: #9a5136;
+  --c-line-warm: color-mix(in srgb, var(--c-text) 11%, transparent);
+
+  /* 颜色 · Grove 材质与重点强调令牌 */
+  --c-lime: #ddf30d;
+  --c-lime-hover: #d1e709;
+  --c-lime-ink: #161917;
+  --c-lime-soft: rgba(221, 243, 13, 0.22);
+  --c-glass-bg: rgba(255, 255, 255, 0.46);
+  --c-glass-bg-hover: rgba(255, 255, 255, 0.62);
+  --c-glass-bg-strong: rgba(255, 255, 255, 0.74);
+  --c-glass-edge: rgba(255, 255, 255, 0.66);
+  --c-glass-edge-strong: rgba(255, 255, 255, 0.86);
+  --c-glass-blur: 22px;
+  --c-chip-bg: rgba(255, 255, 255, 0.68);
+  --c-chip-border: rgba(24, 28, 25, 0.10);
+  --c-track-line: rgba(24, 28, 25, 0.16);
+
+  /* 颜色 · 局部焦点色场（仅用于 3 张视觉焦点卡） */
+  --c-focal-green:
+    radial-gradient(ellipse 72% 70% at 50% 56%, rgba(30, 128, 56, 0.94) 0%, rgba(72, 156, 68, 0.82) 38%, rgba(164, 198, 102, 0.52) 72%, rgba(255, 255, 255, 0.34) 100%);
+  --c-focal-amber:
+    radial-gradient(ellipse 74% 72% at 50% 54%, rgba(217, 86, 26, 0.95) 0%, rgba(232, 124, 62, 0.84) 40%, rgba(239, 174, 126, 0.56) 74%, rgba(255, 255, 255, 0.36) 100%);
+  --c-focal-pink:
+    radial-gradient(circle at 50% 54%, rgba(255, 48, 124, 0.94) 0%, rgba(255, 114, 166, 0.72) 44%, rgba(255, 200, 222, 0.46) 76%, rgba(255, 255, 255, 0.42) 100%);
+  --c-focal-ink: #ffffff;
+  --c-focal-sub: rgba(255, 255, 255, 0.82);
+  --c-focal-edge: rgba(255, 255, 255, 0.58);
+
+  /* 颜色 · 兼容扩展焦点辅色 */
+  --c-pink: #ff5b96;
+  --c-pink-hover: #e84682;
+  --c-pink-soft: #fff0f6;
+  --c-pink-glow: rgba(255, 91, 150, 0.24);
+  --c-pink-ink: #ffffff;
+  --c-sky: #6b8f5e;
+  --c-sky-soft: #edf4ea;
+
+  /* 颜色 · 壳层半透明与表面细分 */
+  --c-topbar-bg: rgba(244, 245, 241, 0.58);
+  --c-subbar-bg: rgba(244, 245, 241, 0.56);
+  --c-panel-bg: rgba(255, 255, 255, 0.64);
+  --c-panel-head-bg: rgba(255, 255, 255, 0.52);
+  --c-backdrop: rgba(20, 24, 22, 0.34);
+  --c-brand-color: var(--c-text);
+  --c-brand-dot: var(--c-accent);
+  --c-nav-indicator: var(--c-accent);
+  --c-thumb-bg: #f4f3ef;
+  --c-thumb-bg-hover: #eae8e2;
+  --c-paper-fade: rgba(252, 251, 248, 0);
+  --c-shimmer-mid: #f1f0ec;
+  --c-stage-glow: rgba(255, 255, 255, 0.56);
+  --c-grain-opacity: 0.018;
+
+  /* 颜色 · 语义 */
+  --c-success: #2f7d44;
+  --c-success-soft: rgba(47, 125, 68, 0.13);
+  --c-warning: #9a6a1b;
+  --c-warning-soft: rgba(154, 106, 27, 0.14);
+  --c-danger: #b83b32;
+  --c-danger-hover: #962c24;
+  --c-danger-soft: rgba(184, 59, 50, 0.12);
+
+  /* 字阶与字体（零网络字体 · 跨 macOS / Windows 现代无衬线中文栈） */
+  --f-ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI Variable Text", "PingFang SC", "HarmonyOS Sans SC", "Noto Sans SC", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+  --f-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "PingFang SC", "HarmonyOS Sans SC", "Noto Sans SC", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+  --f-serif: "Songti SC", "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", "STSong", Georgia, serif;
+  --f-mono: "SF Mono", "Cascadia Mono", ui-monospace, "Consolas", monospace;
+  --fs-11: 11.5px;
+  --fs-12: 12px;
+  --fs-13: 13px;
+  --fs-15: 15px;
+  --fs-18: 18px;
+  --fs-22: 22px;
+  --fs-26: 26px;
+  --lh-ui: 1.55;
+  --lh-display: 1.2;
+
+  /* 间距 */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+
+  /* 圆角（统一设计令牌，支持全局一键同步） */
+  --r-sm: 8px;
+  --r-btn: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 26px;
+  --r-bento: 28px;
+  --r-pill: 999px;
+
+  /* 阴影（3 档轻盈弥散，无 inset 高光） */
+  --e1: 0 2px 8px rgba(22, 26, 23, 0.04);
+  --e2: 0 10px 28px rgba(22, 26, 23, 0.07);
+  --e3: 0 22px 48px rgba(22, 26, 23, 0.14);
+
+  /* 动效（流淌减速 / 咔嗒回弹 / 快速离场） */
+  --t-fast: 140ms;
+  --t-base: 220ms;
+  --t-slow: 360ms;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.2, 0.9, 0.25, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+
+  /* 层级 */
+  --z-sticky: 20;
+  --z-drawer: 40;
+  --z-feature: 50;
+  --z-inline-editor: 55;
+  --z-modal: 60;
+  --z-toast: 80;
+
+  /* 布局列宽 */
+  --col-left: 312px;
+  --col-right: 344px;
+
+  /* ---- 旧变量别名（由语义变量派生，自动随主题切换） ---- */
+  --accent: var(--c-accent);
+  --accent-hover: var(--c-accent-hover);
+  --accent-active: var(--c-accent-active);
+  --accent-ink: var(--c-accent-ink);
+  --accent-soft: var(--c-accent-soft);
+  --accent-soft-strong: var(--c-accent-soft-strong);
+  --accent-border: var(--c-accent-border);
+  --accent-focus: color-mix(in srgb, var(--c-accent) 24%, transparent);
+  --accent-halo: var(--c-accent-halo);
+
+  --ui-bg: var(--c-bg);
+  --ui-stage: var(--c-stage-bg);
+  --ui-surface: var(--c-surface);
+  --ui-surface-subtle: var(--c-surface-2);
+  --ui-well: var(--c-surface-2);
+  --ui-text: var(--c-text);
+  --ui-text-secondary: var(--c-text-2);
+  --ui-text-muted: var(--c-text-3);
+  --ui-text-tertiary: var(--c-text-3);
+  --ui-hairline: var(--c-line);
+  --ui-hairline-soft: color-mix(in srgb, var(--c-text) 6%, transparent);
+  --ui-hairline-hover: var(--c-line-strong);
+  --ui-fill: color-mix(in srgb, var(--c-text) 5%, transparent);
+  --ui-fill-hover: color-mix(in srgb, var(--c-text) 9%, transparent);
+  --ui-track: color-mix(in srgb, var(--c-text) 7%, transparent);
+
+  --success: var(--c-success);
+  --success-soft: var(--c-success-soft);
+  --warning: var(--c-warning);
+  --warning-soft: var(--c-warning-soft);
+  --danger: var(--c-danger);
+  --danger-hover: var(--c-danger-hover);
+  --danger-soft: var(--c-danger-soft);
+
+  --shadow-panel: var(--e1);
+  --shadow-card: var(--e1);
+  --shadow-card-hover: var(--e2);
+  --shadow-device: 0 2px 6px rgba(20, 24, 22, 0.05), 0 18px 44px rgba(20, 24, 22, 0.11);
+  --shadow-modal: var(--e3);
+  --shadow-seg: 0 1px 3px rgba(20, 24, 22, 0.08);
+
+  --font-sans: var(--f-ui);
+  --font-serif: var(--f-serif);
+  --font-mono: var(--f-mono);
+
+  --ease-apple: var(--ease);
+  --studio-muted: var(--c-text-3);
+}
+
+/* 可选多题材环境预设 */
+:root[data-topic="tech"] {
+  --brand-primary: #2d66b8;
+  --c-accent: #2d66b8;
+}
+
+:root[data-topic="finance"] {
+  --brand-primary: #21446e;
+  --c-accent: #21446e;
+}
+
+:root[data-topic="travel"] {
+  --brand-primary: #287a72;
+  --c-accent: #287a72;
+}
+
+:root[data-topic="lifestyle"] {
+  --brand-primary: #4f7a33;
+  --c-accent: #4f7a33;
+}
+
+/* ==========================================================================
+   主题 1 · 晨光弥散（Grove Light — 默认启用）
+   四色弥散环境底：暖杏 #FCE9D6 · 柔绿 #CBE5C5 · 淡粉 #F8D3E1 · 灰蓝 #DCE3EC
+   半透明白卡（46%）+ 1px 细白描边（66%）+ 28px 大圆角
+   ========================================================================== */
+:root[data-ui-theme="grove-light"] {
+  color-scheme: light;
+  --c-bg: #e7e8e3;
+  --c-bg-mesh:
+    radial-gradient(ellipse 56% 52% at 14% 22%, rgba(252, 233, 214, 0.92) 0%, rgba(252, 233, 214, 0) 68%),
+    radial-gradient(ellipse 52% 56% at 18% 76%, rgba(203, 229, 197, 0.88) 0%, rgba(203, 229, 197, 0) 66%),
+    radial-gradient(ellipse 54% 52% at 86% 18%, rgba(248, 211, 225, 0.86) 0%, rgba(248, 211, 225, 0) 68%),
+    radial-gradient(ellipse 58% 58% at 80% 82%, rgba(220, 227, 236, 0.92) 0%, rgba(220, 227, 236, 0) 70%),
+    linear-gradient(135deg, #f3efe9 0%, #eaece8 52%, #e6eaef 100%);
+  --c-surface: rgba(255, 255, 255, 0.72);
+  --c-surface-2: rgba(255, 255, 255, 0.52);
+  --c-paper: #fcfbf8;
+  --c-stage-bg: rgba(242, 244, 240, 0.55);
+  --c-line: rgba(24, 29, 25, 0.09);
+  --c-line-strong: rgba(24, 29, 25, 0.16);
+  --c-line-warm: rgba(24, 29, 25, 0.11);
+  --c-text: #161b18;
+  --c-text-2: #48504b;
+  --c-text-3: #59615c;
+
+  --c-accent: #276e3b;
+  --c-accent-tint: rgba(39, 110, 59, 0.08);
+  --c-accent-hover: #1f5c30;
+  --c-accent-active: #184a26;
+  --c-accent-ink: #1e572e;
+  --c-accent-soft: rgba(39, 110, 59, 0.10);
+  --c-accent-soft-strong: rgba(39, 110, 59, 0.16);
+  --c-accent-border: rgba(39, 110, 59, 0.28);
+  --c-accent-halo: rgba(39, 110, 59, 0.14);
+  --c-on-accent: #ffffff;
+
+  --c-lime: #ddf30d;
+  --c-lime-hover: #d1e60a;
+  --c-lime-ink: #161917;
+  --c-lime-soft: rgba(221, 243, 13, 0.28);
+
+  --c-glass-bg: rgba(255, 255, 255, 0.46);
+  --c-glass-bg-hover: rgba(255, 255, 255, 0.62);
+  --c-glass-bg-strong: rgba(255, 255, 255, 0.78);
+  --c-glass-edge: rgba(255, 255, 255, 0.68);
+  --c-glass-edge-strong: rgba(255, 255, 255, 0.88);
+  --c-chip-bg: rgba(255, 255, 255, 0.72);
+  --c-chip-border: rgba(24, 29, 25, 0.10);
+  --c-track-line: rgba(24, 29, 25, 0.16);
+
+  --c-focal-green:
+    radial-gradient(ellipse 72% 70% at 50% 56%, rgba(24, 122, 50, 0.96) 0%, rgba(58, 146, 58, 0.88) 44%, rgba(124, 174, 82, 0.78) 78%, rgba(164, 194, 124, 0.68) 100%);
+  --c-focal-amber:
+    radial-gradient(ellipse 74% 72% at 50% 54%, rgba(212, 78, 22, 0.96) 0%, rgba(226, 114, 52, 0.88) 44%, rgba(226, 152, 102, 0.80) 78%, rgba(214, 166, 134, 0.72) 100%);
+  --c-focal-pink:
+    radial-gradient(circle at 50% 55%, rgba(255, 38, 118, 0.95) 0%, rgba(246, 92, 152, 0.82) 48%, rgba(242, 148, 186, 0.72) 80%, rgba(238, 178, 204, 0.68) 100%);
+  --c-focal-ink: #ffffff;
+  --c-focal-sub: rgba(255, 255, 255, 0.86);
+  --c-focal-edge: rgba(255, 255, 255, 0.64);
+
+  --c-topbar-bg: rgba(246, 246, 243, 0.58);
+  --c-subbar-bg: rgba(246, 246, 243, 0.54);
+  --c-panel-bg: rgba(255, 255, 255, 0.64);
+  --c-panel-head-bg: rgba(255, 255, 255, 0.52);
+  --c-backdrop: rgba(20, 24, 22, 0.34);
+  --c-brand-color: #181c19;
+  --c-brand-dot: #276e3b;
+  --c-nav-indicator: #181c19;
+  --c-thumb-bg: #f4f3ef;
+  --c-thumb-bg-hover: #eae8e2;
+  --c-shimmer-mid: #f0efe9;
+  --c-stage-glow: rgba(255, 255, 255, 0.62);
+  --c-grain-opacity: 0.014;
+
+  --e1: 0 2px 10px rgba(24, 29, 25, 0.04);
+  --e2: 0 12px 30px rgba(24, 29, 25, 0.07);
+  --e3: 0 24px 52px rgba(24, 29, 25, 0.14);
+
+  --ui-hairline-soft: rgba(24, 29, 25, 0.06);
+  --ui-fill: rgba(24, 29, 25, 0.045);
+  --ui-fill-hover: rgba(24, 29, 25, 0.085);
+  --ui-track: rgba(24, 29, 25, 0.065);
+  --shadow-device: 0 2px 8px rgba(24, 29, 25, 0.06), 0 18px 42px rgba(24, 29, 25, 0.10);
+}
+
+/* ==========================================================================
+   主题 2 · 黑曜石毛玻璃（Grove Dark — 暗黑模式一键切换）
+   Botanical Obsidian · 低饱和暗底 + 细白微边 + 局部高饱和色场 + 酸橙黄 #DDF30D
+   ========================================================================== */
+:root[data-ui-theme="grove-dark"] {
+  color-scheme: dark;
+  --c-bg: #0d100f;
+  --c-bg-mesh:
+    radial-gradient(ellipse 52% 48% at 14% 26%, rgba(42, 108, 58, 0.22) 0%, rgba(42, 108, 58, 0) 68%),
+    radial-gradient(ellipse 46% 50% at 86% 18%, rgba(196, 52, 112, 0.17) 0%, rgba(196, 52, 112, 0) 66%),
+    radial-gradient(ellipse 52% 52% at 74% 86%, rgba(46, 72, 98, 0.20) 0%, rgba(46, 72, 98, 0) 70%),
+    linear-gradient(160deg, #0d100f 0%, #111514 55%, #0c0f10 100%);
+  --c-surface: #171c1b;
+  --c-surface-2: #1e2422;
+  --c-paper: #fcfbf8;
+  --c-stage-bg: rgba(15, 19, 18, 0.72);
+  --c-line: rgba(255, 255, 255, 0.09);
+  --c-line-strong: rgba(255, 255, 255, 0.16);
+  --c-line-warm: rgba(255, 255, 255, 0.11);
+  --c-text: #f2f5f3;
+  --c-text-2: #b8c2bc;
+  --c-text-3: #95a09a;
+
+  --c-accent: #ddf30d;
+  --c-accent-tint: rgba(221, 243, 13, 0.12);
+  --c-accent-hover: #e8fc38;
+  --c-accent-active: #c8dc08;
+  --c-accent-ink: #ddf30d;
+  --c-accent-soft: rgba(221, 243, 13, 0.12);
+  --c-accent-soft-strong: rgba(221, 243, 13, 0.20);
+  --c-accent-border: rgba(221, 243, 13, 0.36);
+  --c-accent-halo: rgba(221, 243, 13, 0.22);
+  --c-on-accent: #121513;
+
+  --c-lime: #ddf30d;
+  --c-lime-hover: #ebff3a;
+  --c-lime-ink: #121513;
+  --c-lime-soft: rgba(221, 243, 13, 0.16);
+
+  --c-glass-bg: rgba(24, 29, 28, 0.66);
+  --c-glass-bg-hover: rgba(33, 40, 38, 0.78);
+  --c-glass-bg-strong: rgba(28, 34, 33, 0.88);
+  --c-glass-edge: rgba(255, 255, 255, 0.10);
+  --c-glass-edge-strong: rgba(255, 255, 255, 0.20);
+  --c-chip-bg: rgba(255, 255, 255, 0.08);
+  --c-chip-border: rgba(255, 255, 255, 0.12);
+  --c-track-line: rgba(255, 255, 255, 0.16);
+
+  --c-focal-green:
+    radial-gradient(ellipse 70% 68% at 50% 56%, rgba(34, 152, 66, 0.94) 0%, rgba(44, 126, 56, 0.78) 44%, rgba(28, 66, 38, 0.72) 78%, rgba(22, 30, 26, 0.88) 100%);
+  --c-focal-amber:
+    radial-gradient(ellipse 70% 68% at 50% 54%, rgba(228, 98, 30, 0.94) 0%, rgba(196, 94, 42, 0.80) 44%, rgba(92, 48, 28, 0.74) 78%, rgba(28, 24, 22, 0.88) 100%);
+  --c-focal-pink:
+    radial-gradient(circle at 50% 54%, rgba(255, 52, 128, 0.94) 0%, rgba(192, 46, 102, 0.74) 48%, rgba(68, 26, 44, 0.76) 80%, rgba(26, 22, 25, 0.90) 100%);
+  --c-focal-ink: #ffffff;
+  --c-focal-sub: rgba(255, 255, 255, 0.82);
+  --c-focal-edge: rgba(255, 255, 255, 0.16);
+
+  --c-pink: #ff5593;
+  --c-pink-hover: #ff73a7;
+  --c-pink-soft: rgba(255, 85, 147, 0.16);
+  --c-pink-glow: rgba(255, 85, 147, 0.30);
+  --c-pink-ink: #ffffff;
+  --c-sky: #6bc48f;
+  --c-sky-soft: rgba(107, 196, 143, 0.14);
+
+  --c-topbar-bg: rgba(15, 19, 18, 0.74);
+  --c-subbar-bg: rgba(17, 21, 20, 0.72);
+  --c-panel-bg: rgba(23, 28, 27, 0.78);
+  --c-panel-head-bg: rgba(28, 34, 33, 0.74);
+  --c-backdrop: rgba(4, 6, 5, 0.64);
+  --c-brand-color: #f2f5f3;
+  --c-brand-dot: #ddf30d;
+  --c-nav-indicator: #ddf30d;
+  --c-thumb-bg: #1e2422;
+  --c-thumb-bg-hover: #272f2d;
+  --c-shimmer-mid: #242b29;
+  --c-stage-glow: rgba(221, 243, 13, 0.05);
+  --c-grain-opacity: 0.024;
+
+  --c-success: #52c97a;
+  --c-success-soft: rgba(82, 201, 122, 0.16);
+  --c-warning: #f0b545;
+  --c-warning-soft: rgba(240, 181, 69, 0.16);
+  --c-danger: #f0655d;
+  --c-danger-hover: #ff7c75;
+  --c-danger-soft: rgba(240, 101, 93, 0.16);
+
+  --e1: 0 2px 10px rgba(0, 0, 0, 0.24);
+  --e2: 0 12px 32px rgba(0, 0, 0, 0.38);
+  --e3: 0 24px 56px rgba(0, 0, 0, 0.56);
+
+  --ui-hairline-soft: rgba(255, 255, 255, 0.06);
+  --ui-fill: rgba(255, 255, 255, 0.06);
+  --ui-fill-hover: rgba(255, 255, 255, 0.11);
+  --ui-track: rgba(255, 255, 255, 0.08);
+  --shadow-device: 0 4px 12px rgba(0, 0, 0, 0.36), 0 20px 48px rgba(0, 0, 0, 0.48);
+  --shadow-seg: 0 1px 4px rgba(0, 0, 0, 0.34);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-fast: 0ms;
+    --t-base: 0ms;
+    --t-slow: 0ms;
+  }
+}

@@ -1,0 +1,1123 @@
+<!doctype html>
+<html lang="zh-CN" data-ui-theme="grove-light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InkPress · 排版工作台</title>
+    <meta
+      name="description"
+      content="面向公众号与小红书写作者的可视化排版工作台，内置原创内联组件库、Eagle 式素材管理、纯文本一键排版与文章存档。"
+    />
+    <meta property="og:title" content="InkPress · 排版工作台" />
+    <meta
+      property="og:description"
+      content="面向公众号与小红书写作者的可视化排版工作台，内置原创内联组件库、Eagle 式素材管理、纯文本一键排版与文章存档。"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#e7e8e3" />
+    <!-- 设计令牌 v4 · Grove 弥散毛玻璃双态体系（晨光弥散 / 黑曜石暗黑）：固定顺序引入，零构建 -->
+    <link rel="stylesheet" href="./css/tokens.css?v=20261128b4" />
+    <link rel="stylesheet" href="./css/base.css?v=20261128b4" />
+    <link rel="stylesheet" href="./css/layout.css?v=20261128b4" />
+    <link rel="stylesheet" href="./css/components.css?v=20261128b4" />
+    <link rel="stylesheet" href="./css/views-home.css?v=20261128b4" />
+    <link rel="stylesheet" href="./css/views-docs.css?v=20261128b4" />
+    <link rel="stylesheet" href="./css/views-editor.css?v=20261128b4" />
+    <link rel="stylesheet" href="./css/drawer.css?v=20261128b4" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+  </head>
+  <body>
+    <div id="app" class="app-shell" data-view="home">
+      <!-- 顶部固定主导航栏（首页 / 文稿 / 编辑器 + 上下文操作区） -->
+      <header class="topbar" role="banner">
+        <div class="topbar-brand">
+          <span class="brand-mark" id="brand-name" role="button" tabindex="0" title="回到首页">
+            InkPress
+          </span>
+        </div>
+
+        <nav class="primary-nav" role="tablist" aria-label="主导航">
+          <button type="button" role="tab" id="nav-home" class="nav-tab is-active" data-view="home" aria-selected="true">
+            首页
+          </button>
+          <button type="button" role="tab" id="nav-docs" class="nav-tab" data-view="docs" aria-selected="false">
+            文稿
+          </button>
+          <button type="button" role="tab" id="nav-editor" class="nav-tab" data-view="editor" aria-selected="false">
+            编辑器
+          </button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button type="button" id="ui-theme-btn" class="theme-trigger" title="切换明暗毛玻璃主题" aria-haspopup="menu" aria-expanded="false">
+            <span class="theme-trigger-swatches" aria-hidden="true"><i class="sw-a"></i><i class="sw-b"></i></span>
+            <span class="theme-trigger-label" id="ui-theme-label">晨光弥散</span>
+          </button>
+          <button type="button" id="cmdk-btn" class="cmdk-trigger" title="搜索与命令 (Ctrl+K / ⌘K)" aria-haspopup="dialog" aria-label="搜索与命令">
+            <svg class="cmdk-trigger-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <line x1="20" y1="20" x2="16.2" y2="16.2" />
+            </svg>
+            <span class="cmdk-trigger-glyph" aria-hidden="true">⌘K</span>
+            <span class="cmdk-trigger-label">搜索</span>
+          </button>
+
+          <div class="topbar-context" id="topbar-new-actions">
+            <button type="button" id="topbar-new-doc-btn" class="secondary-btn compact-btn" title="打开空白画布">新建空白</button>
+            <button type="button" id="topbar-import-btn" class="primary-btn compact-btn" title="粘贴或拖入纯文本 / Markdown 一键排版">导入文本</button>
+          </div>
+
+          <!-- 仅编辑器视图显示：目标文稿明确，避免在浏览其他稿件时误操作 -->
+          <div class="topbar-context" id="editor-context-actions" hidden>
+            <button type="button" id="copy-all-btn" class="primary-btn compact-btn" title="复制全篇富文本并内嵌图片 (Ctrl+C)">
+              一键复制全文
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- 全局服务状态 / 错误提示条（仅在加载失败时显示） -->
+      <div id="global-error-banner" class="error-banner" hidden role="alert">
+        <span id="global-error-text">无法读取后端接口数据</span>
+        <button type="button" id="retry-bootstrap-btn" class="ghost-btn compact-btn">重新连接</button>
+      </div>
+
+      <p class="sr-only" id="route-announcer" aria-live="polite"></p>
+
+      <!-- 一级视图容器 -->
+      <div class="app-views">
+        <!-- ================================================================
+             视图 1：首页（Grove 非对称 Bento 看板 · 刻度时间轴 + 5×7 点阵数据 + 375px 校样）
+             ================================================================ -->
+        <section id="view-home" class="app-view view-home" data-view-panel="home" hidden aria-label="首页">
+          <div class="bento-shell">
+            <!-- 开放式大字头与内联 KPI（无卡片框，直接落在弥散色场上） -->
+            <header class="bento-open-header">
+              <div class="bento-header-top">
+                <div class="bento-header-eyebrow">
+                  <span class="bento-greeting-eyebrow" id="home-eyebrow">早上好，欢迎回到创作桌面</span>
+                  <aside class="home-date-rail" aria-label="今天">
+                    <span class="home-month" id="home-date-month">NOV</span>
+                    <span class="home-day" id="home-date-day">28</span>
+                    <span class="home-week" id="home-date-week">周六</span>
+                    <span class="home-year" id="home-date-year">2026</span>
+                  </aside>
+                  <p class="home-date tabular-nums" id="home-date"></p>
+                </div>
+
+                <div class="bento-header-context">
+                  <span class="bento-viewing-hint tabular-nums" id="home-viewing-hint">当前查看 · 近 6 个月</span>
+                  <button type="button" class="bento-mode-pill" id="home-mode-quick-toggle" title="一键切换晨光弥散 / 黑曜石暗黑">
+                    <span class="bento-mode-dot" aria-hidden="true"></span>
+                    <span id="home-mode-quick-label">切换暗黑</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="bento-title-row">
+                <h1 class="home-hello" id="home-hello" tabindex="-1">InkPress · 排版工作台</h1>
+                <div class="bento-inline-kpis" id="home-inline-kpis" aria-label="核心概览指标">
+                  <div class="bento-kpi">
+                    <span class="bento-kpi-num tabular-nums" id="home-kpi-total">0</span>
+                    <span class="bento-kpi-pill is-lime">文稿总数</span>
+                  </div>
+                  <div class="bento-kpi">
+                    <span class="bento-kpi-num tabular-nums" id="home-kpi-wechat">0</span>
+                    <span class="bento-kpi-pill is-mint">公众号</span>
+                  </div>
+                  <div class="bento-kpi">
+                    <span class="bento-kpi-num tabular-nums" id="home-kpi-xhs">0</span>
+                    <span class="bento-kpi-pill is-soft">小红书</span>
+                  </div>
+                  <div class="bento-kpi">
+                    <span class="bento-kpi-num tabular-nums" id="home-kpi-today">0</span>
+                    <span class="bento-kpi-pill is-outline">今日更新</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 横向点阵刻度时间轴（点击月份原地浮出摘要，下方全屏数据同步联动） -->
+              <div class="bento-timeline-wrap" id="home-timeline-wrap" aria-label="近 6 个月创作时间轴">
+                <div class="bento-timeline-popover" id="home-timeline-popover" role="status" aria-live="polite">
+                  <span class="popover-trend" id="home-popover-trend">↗ 本月产出</span>
+                  <span class="popover-sub tabular-nums" id="home-popover-sub">正在读取月度统计…</span>
+                </div>
+                <div class="bento-timeline-track" id="home-timeline" role="tablist" aria-label="按月筛选看板数据"></div>
+              </div>
+            </header>
+
+            <!-- 主 Bento 非对称网格（1.25fr · 1.25fr · 1.10fr） -->
+            <section class="home-hero bento-main-grid" aria-label="核心指标与实时校样">
+              <!-- 焦点卡 1：绿渐变色场 + 5×7 点阵活跃分 + 16×6 点阵柱图 -->
+              <article class="bento-card bento-focal bento-focal-green" id="home-focal-activity" tabindex="0" role="button" aria-label="查看近 6 个月创作产出趋势">
+                <div class="focal-head">
+                  <span class="focal-label" id="home-focal-activity-label">本月创作指数</span>
+                  <span class="focal-chip tabular-nums" id="home-focal-activity-month">11月</span>
+                </div>
+                <div class="focal-matrix-wrap">
+                  <div class="dot-matrix-host" id="home-dot-score" aria-label="创作指数"></div>
+                  <p class="focal-sub" id="home-focal-activity-sub">正在汇总本月文稿…</p>
+                </div>
+                <div class="focal-hist-wrap" id="home-dot-hist" aria-hidden="true"></div>
+              </article>
+
+              <!-- 焦点卡 2：暖橙渐变色场 + 5×7 点阵阅读时长 + 刻度标尺 -->
+              <article class="bento-card bento-focal bento-focal-amber" id="home-focal-read" tabindex="0" role="button" aria-label="打开当前聚焦文稿">
+                <div class="focal-head">
+                  <span class="focal-label" id="home-focal-read-label">聚焦文稿阅读时长</span>
+                  <span class="focal-chip tabular-nums" id="home-focal-read-mode">公众号</span>
+                </div>
+                <div class="focal-matrix-wrap">
+                  <div class="dot-matrix-host" id="home-dot-read" aria-label="预计阅读分钟数"></div>
+                  <p class="focal-sub" id="home-focal-read-sub">点击卡片进入编辑器</p>
+                </div>
+                <div class="focal-ruler-wrap" aria-hidden="true">
+                  <span class="focal-ruler-caption" id="home-focal-ruler-caption">理想阅读 5–10 分钟</span>
+                  <div class="focal-ruler-bar">
+                    <div class="focal-ruler-ticks"></div>
+                    <span class="focal-ruler-needle" id="home-focal-needle" style="left: 48%;"></span>
+                  </div>
+                </div>
+              </article>
+
+              <!-- 右侧功能列：导入新建 + 粉红雷达脉冲 + 375px 实时校样 -->
+              <div class="bento-right-stack">
+                <div class="bento-right-top">
+                  <!-- R1：新建与拖放导入 -->
+                  <div class="bento-card bento-util-card">
+                    <div class="util-card-head">
+                      <span class="util-card-title">开新稿</span>
+                      <button type="button" id="home-blank-btn" class="bento-circle-btn" title="新建空白文稿" aria-label="新建空白文稿">+</button>
+                    </div>
+                    <button type="button" id="home-import-tile" class="bento-drop-tile" title="粘贴纯文本或 Markdown，或直接拖入 .md / .txt 文件">
+                      <span class="bento-drop-icon" aria-hidden="true">↓</span>
+                      <span class="bento-drop-main">拖入 .md / .txt</span>
+                      <span class="bento-drop-sub">一键排版</span>
+                    </button>
+                    <div class="util-quick-links">
+                      <button type="button" id="home-gallery-tile" class="util-chip-btn" title="从模板开始一篇新文稿">
+                        模板 <span class="tabular-nums" id="home-gallery-count">14 套</span>
+                      </button>
+                      <button type="button" id="home-my-templates-tile" class="util-chip-btn" title="我的模板">
+                        我的 <span class="tabular-nums" id="home-my-templates-count"></span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- R2：粉红雷达脉冲卡（发布前体检与 375px 真机预览） -->
+                  <div class="bento-card bento-radar-card" id="home-radar-card" tabindex="0" role="button" aria-label="打开发布体检与手机真机预览">
+                    <div class="radar-head">
+                      <span class="radar-title">体检与真机</span>
+                      <button type="button" id="home-radar-btn" class="bento-circle-btn is-on-focal" title="打开体检与手机预览面板" aria-label="打开体检与手机预览面板">+</button>
+                    </div>
+                    <div class="radar-rings" aria-hidden="true">
+                      <span class="radar-ring r1"></span>
+                      <span class="radar-ring r2"></span>
+                      <span class="radar-ring r3"></span>
+                      <span class="radar-core"></span>
+                    </div>
+                    <div class="radar-foot">
+                      <span class="radar-status-dot" aria-hidden="true"></span>
+                      <span class="radar-status-text" id="home-radar-status">375px 待体检</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- R3：375px 实时校样与继续写作卡 -->
+                <article class="bento-card home-continue bento-proof-card" id="home-continue-card" aria-label="继续写作">
+                  <div class="bento-proof-info">
+                    <div class="home-continue-head" id="home-continue-head">
+                      <div class="home-continue-loading state-box">正在读取最近文稿…</div>
+                    </div>
+                    <div class="continue-actions" id="home-continue-actions"></div>
+                  </div>
+
+                  <figure class="home-photo" id="home-photo">
+                    <div class="home-photo-img">
+                      <img id="home-photo-real" src="/assets/home-cover.png" alt="" aria-hidden="true" />
+                      <div class="home-proof" id="home-proof"></div>
+                    </div>
+                    <figcaption class="home-photo-cap" id="home-photo-cap"><span>375px 校样</span><span class="proof-cta">编辑 →</span></figcaption>
+                  </figure>
+                </article>
+              </div>
+            </section>
+
+            <!-- 底层非对称网格：左 4 格工作台指标 + 右 3 列文稿/模板架 -->
+            <section class="bento-bottom-grid" aria-label="工作台状态与文稿库">
+              <!-- 左下：4 格紧凑指标卡 -->
+              <div class="bento-conditions-panel">
+                <div class="bento-section-head">
+                  <div>
+                    <h2 class="bento-section-title">工作台指标</h2>
+                    <p class="bento-section-sub">点击卡片查看近 6 个月趋势</p>
+                  </div>
+                  <button type="button" class="bento-pill-btn" id="home-history-btn">趋势视图</button>
+                </div>
+
+                <div class="bento-conditions-grid" id="home-conditions-grid">
+                  <button type="button" class="bento-card cond-card" data-metric="words">
+                    <div class="cond-head">
+                      <span class="cond-name">月度字数</span>
+                      <span class="cond-badge is-lime" id="cond-words-badge">活跃</span>
+                    </div>
+                    <div class="cond-value-row">
+                      <span class="cond-value tabular-nums" id="cond-words-val">0</span>
+                      <span class="cond-unit">字</span>
+                    </div>
+                    <span class="cond-meta" id="cond-words-meta">平均每篇 0 字</span>
+                    <div class="cond-viz cond-viz-slider" aria-hidden="true">
+                      <span class="cond-slider-fill" id="cond-words-bar" style="width: 52%;"></span>
+                      <span class="cond-slider-thumb" id="cond-words-thumb" style="left: 52%;"></span>
+                    </div>
+                  </button>
+
+                  <button type="button" class="bento-card cond-card" data-metric="docs">
+                    <div class="cond-head">
+                      <span class="cond-name">文稿结构</span>
+                      <span class="cond-badge is-mint" id="cond-docs-badge">公众号</span>
+                    </div>
+                    <div class="cond-value-row">
+                      <span class="cond-value tabular-nums" id="cond-blocks-val">0</span>
+                      <span class="cond-unit">块/篇</span>
+                    </div>
+                    <span class="cond-meta" id="cond-docs-meta">累计 0 篇文稿</span>
+                    <div class="cond-viz cond-viz-bars" id="cond-docs-bars" aria-hidden="true"></div>
+                  </button>
+
+                  <button type="button" class="bento-card cond-card" data-metric="components">
+                    <div class="cond-head">
+                      <span class="cond-name">组件库</span>
+                      <span class="cond-badge is-lime">就绪</span>
+                    </div>
+                    <div class="cond-value-row">
+                      <span class="cond-value tabular-nums" id="cond-comp-val">60</span>
+                      <span class="cond-unit">套</span>
+                    </div>
+                    <span class="cond-meta">骨架 · 内容 · 互动</span>
+                    <svg class="cond-sparkline" viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true">
+                      <path d="M2 18 L18 16 L34 14 L50 11 L68 12 L84 7 L98 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                      <circle cx="98" cy="5" r="2.6" fill="var(--c-lime)" />
+                    </svg>
+                  </button>
+
+                  <button type="button" class="bento-card cond-card" data-metric="assets">
+                    <div class="cond-head">
+                      <span class="cond-name">素材库</span>
+                      <span class="cond-badge is-soft">已索引</span>
+                    </div>
+                    <div class="cond-value-row">
+                      <span class="cond-value tabular-nums" id="cond-assets-val">0</span>
+                      <span class="cond-unit">项</span>
+                    </div>
+                    <span class="cond-meta">静态插图与动图</span>
+                    <div class="cond-viz cond-viz-dots" id="cond-assets-dots" aria-hidden="true"></div>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 右下：最近文稿 / 推荐模板 3 列卡片架 -->
+              <section class="bento-library-panel home-recent" id="home-recent" aria-labelledby="home-recent-label">
+                <div class="bento-section-head">
+                  <div>
+                    <h2 class="bento-section-title" id="home-recent-label">文稿与模板架</h2>
+                    <p class="bento-section-sub" id="home-recent-sub">点击预览 375px 校样，双击进入编辑</p>
+                  </div>
+                  <div class="bento-lib-controls">
+                    <div class="bento-mini-seg" role="tablist" aria-label="卡片架模式">
+                      <button type="button" class="bento-mini-seg-btn is-active" data-shelf-tab="docs" aria-selected="true">文稿</button>
+                      <button type="button" class="bento-mini-seg-btn" data-shelf-tab="templates" aria-selected="false">模板</button>
+                    </div>
+                    <a class="bento-pill-btn" id="home-all-docs" href="#/docs">全部 <span id="home-all-docs-count">→</span></a>
+                  </div>
+                </div>
+
+                <div class="home-recent-grid bento-shelf-grid" id="home-recent-grid"></div>
+              </section>
+            </section>
+
+            <!-- 底部轻量化工具索引条 -->
+            <footer class="home-tools" aria-label="工具与资源">
+              <div class="home-tools-group">
+                <span class="home-tools-label">工作台入口</span>
+                <button type="button" class="home-tool" id="home-tool-assets">素材库 <span class="home-tool-count" id="home-tool-assets-count">—</span></button>
+                <button type="button" class="home-tool" id="home-tool-components">组件库 <span class="home-tool-count" id="home-tool-components-count">—</span></button>
+                <button type="button" class="home-tool" id="home-tool-lint">发布前体检</button>
+                <button type="button" class="home-tool" id="home-tool-preview">手机预览</button>
+              </div>
+              <button type="button" class="home-tool" id="home-tool-shortcuts">快捷键 <kbd>?</kbd></button>
+            </footer>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             视图 2：文稿（搜索 / 筛选 / 排序 / 双视图 / 回收站）
+             ================================================================ -->
+        <section id="view-docs" class="app-view view-docs" data-view-panel="docs" hidden aria-label="文稿">
+          <div class="docs-container">
+            <header class="docs-header">
+              <div class="docs-title-wrap">
+                <h1 class="docs-title" tabindex="-1">文稿</h1>
+                <p class="docs-subtitle" id="archive-summary-text">所有文稿都会自动保存在这里</p>
+              </div>
+              <div class="docs-toolbar">
+                <input
+                  type="search"
+                  id="archive-search-input"
+                  class="text-input docs-search"
+                  placeholder="搜索文稿标题或版式…"
+                  aria-label="搜索文稿"
+                />
+                <div class="segmented-control compact-seg" role="tablist" aria-label="模式筛选">
+                  <button type="button" class="seg-btn is-active" data-docs-mode="" aria-selected="true">全部</button>
+                  <button type="button" class="seg-btn" data-docs-mode="wechat" aria-selected="false">公众号</button>
+                  <button type="button" class="seg-btn" data-docs-mode="xhs" aria-selected="false">小红书</button>
+                </div>
+                <select id="docs-sort-select" class="select-control" aria-label="文稿排序" title="排序方式">
+                  <option value="updated">最近编辑</option>
+                  <option value="created">创建时间</option>
+                  <option value="title">标题</option>
+                </select>
+                <div class="segmented-control compact-seg" role="tablist" aria-label="视图切换">
+                  <button type="button" class="seg-btn is-active" id="docs-view-grid" data-docs-view="grid" aria-selected="true">网格</button>
+                  <button type="button" class="seg-btn" id="docs-view-list" data-docs-view="list" aria-selected="false">列表</button>
+                </div>
+                <button type="button" id="archive-import-btn" class="secondary-btn compact-btn">导入文本</button>
+                <button type="button" id="archive-new-save-btn" class="secondary-btn compact-btn">新建空白</button>
+              </div>
+            </header>
+
+            <div class="docs-grid" id="archive-grid" role="list">
+              <div class="state-box">正在载入文稿…</div>
+            </div>
+
+            <section class="docs-trash" aria-label="回收站">
+              <button type="button" class="docs-trash-toggle" id="docs-trash-toggle" aria-expanded="false" aria-controls="docs-trash-panel">
+                回收站 <span class="docs-trash-count tabular-nums" id="docs-trash-count">(0)</span>
+              </button>
+              <div class="docs-trash-panel" id="docs-trash-panel" hidden>
+                <div class="docs-trash-list" id="docs-trash-list"></div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             视图 3：编辑器（三栏工作台）
+             ================================================================ -->
+        <section id="view-editor" class="app-view view-editor" data-view-panel="editor" hidden aria-label="编辑器">
+          <!-- 编辑器专属次级控制条（版式类 / 文稿类） -->
+          <div class="workbench-subbar">
+            <div class="subbar-left">
+              <button
+                type="button"
+                id="toggle-left-btn"
+                class="icon-btn panel-collapse-btn"
+                title="折叠 / 展开组件库"
+                aria-label="折叠或展开组件库"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <line x1="9" y1="3" x2="9" y2="21" />
+                </svg>
+              </button>
+
+              <div class="segmented-control" role="tablist" aria-label="排版模式">
+                <button type="button" role="tab" id="mode-wechat" class="seg-btn is-active" data-mode="wechat" aria-selected="true">
+                  公众号长文
+                </button>
+                <button type="button" role="tab" id="mode-xhs" class="seg-btn" data-mode="xhs" aria-selected="false">
+                  小红书卡片
+                </button>
+              </div>
+
+              <div class="template-picker">
+                <label for="template-select" class="sr-only">选择整篇模板</label>
+                <select id="template-select" class="select-control" aria-label="整篇模板">
+                  <option value="">套用整篇模板</option>
+                </select>
+                <button type="button" id="template-gallery-btn" class="ghost-btn compact-btn template-gallery-btn" title="打开模板画廊">
+                  模板库
+                </button>
+              </div>
+
+              <div class="template-picker">
+                <label for="skin-select" class="sr-only">一键换肤</label>
+                <select id="skin-select" class="select-control" aria-label="一键换肤（六语义色槽）" title="按六语义色槽整篇换肤，可撤销">
+                  <option value="">一键换肤</option>
+                  <option value="warm">暖调人文</option>
+                  <option value="heal">自然疗愈</option>
+                  <option value="cold">冷调理性</option>
+                  <option value="edit">高反差编辑</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="subbar-right">
+              <button type="button" id="workbench-import-btn" class="secondary-btn compact-btn" title="粘贴纯文本或 Markdown，一键排版成文稿">
+                导入文本
+              </button>
+              <button type="button" id="undo-btn" class="ghost-btn compact-btn" disabled title="撤销上一步操作 (Ctrl+Z)">
+                撤销
+              </button>
+              <button type="button" id="redo-btn" class="ghost-btn compact-btn" disabled title="重做 (Ctrl+Shift+Z)">
+                重做
+              </button>
+              <span class="subbar-divider" aria-hidden="true"></span>
+              <button type="button" id="save-state-btn" class="save-status" data-state="saved" title="保存状态；点击立即保存 (Ctrl+S)">
+                <span class="save-dot" aria-hidden="true"></span>
+                <span id="save-status-text">已保存</span>
+              </button>
+              <button type="button" id="export-html-btn" class="ghost-btn compact-btn" title="导出独立 HTML 文件">导出 HTML</button>
+
+              <button
+                type="button"
+                id="toggle-right-btn"
+                class="icon-btn panel-collapse-btn"
+                title="折叠 / 展开素材库"
+                aria-label="折叠或展开素材库"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <line x1="15" y1="3" x2="15" y2="21" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- 三栏主体工作区 -->
+          <main class="workspace" id="workspace">
+            <!-- 左栏：组件库 -->
+            <aside class="panel panel-left" id="left-panel" aria-label="组件库">
+              <div class="panel-header">
+                <h2 class="panel-title">组件库</h2>
+                <span class="panel-meta" id="component-count">加载中</span>
+              </div>
+
+              <div class="category-bar" id="category-tabs" role="tablist" aria-label="组件分类"></div>
+              <div class="layer-bar" id="layer-tabs" role="tablist" aria-label="组件层级"></div>
+
+              <div class="panel-scroll" id="component-list" role="region" aria-label="组件列表">
+                <div class="state-box">正在从服务端读取组件…</div>
+              </div>
+            </aside>
+
+            <!-- 中栏：排版画布 + 选中块参数编修 -->
+            <section class="panel panel-center" id="center-panel" aria-label="排版画布">
+              <div class="canvas-stage">
+                <div class="canvas-column">
+                  <div class="canvas-toolbar">
+                    <div class="canvas-meta" id="canvas-meta">
+                      <button
+                        type="button"
+                        id="current-doc-label"
+                        class="current-doc-label doc-title-btn is-draft"
+                        title="当前文稿（点击展开文稿操作）"
+                        aria-haspopup="menu"
+                        aria-expanded="false"
+                      >
+                        <span id="current-doc-title-text">空白文稿</span>
+                        <svg class="doc-title-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="m6 9 6 6 6-6" />
+                        </svg>
+                      </button>
+                      <div class="canvas-meta-right">
+                        <span id="canvas-mode-label" class="canvas-mode-label">公众号模式 · 375px</span>
+                        <span class="canvas-meta-stats">
+                          <span id="canvas-block-count" class="tabular-nums">0 块</span>
+                          <span class="canvas-meta-dot" aria-hidden="true">·</span>
+                          <span id="canvas-word-count" class="tabular-nums">0 字</span>
+                        </span>
+                        <button type="button" id="clear-canvas-btn" class="ghost-btn compact-btn danger-text" disabled>
+                          清空画布
+                        </button>
+                      </div>
+                    </div>
+                    <div class="canvas-toolbar-actions">
+                      <label class="sr-only" for="density-select">阅读密度档位</label>
+                      <select id="density-select" class="select-control" aria-label="阅读密度档位" title="排版规范 v1.0 · 三级阅读密度">
+                        <option value="A">A · 高密理性</option>
+                        <option value="B" selected>B · 均衡叙事</option>
+                        <option value="C">C · 舒缓沉浸</option>
+                      </select>
+                      <label class="sr-only" for="whitespace-select">根容器留白</label>
+                      <select id="whitespace-select" class="select-control" aria-label="根容器留白" title="677px 根容器 · 留白档位">
+                        <option value="standard" selected>标准留白</option>
+                        <option value="immersive">高留白</option>
+                      </select>
+                      <button type="button" id="dark-preview-btn" class="ghost-btn compact-btn" aria-pressed="false" title="模拟微信暗黑模式自动反色，检查可读性">
+                        暗黑预览
+                      </button>
+                      <button type="button" id="toggle-inspector-btn" class="ghost-btn compact-btn" aria-pressed="true" title="切换参数面板 / 全宽预览">
+                        <span data-inspector-label="open">全宽预览</span><span data-inspector-label="closed">参数面板</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- 手机阅读列预览区 -->
+                  <div class="preview-scroll" id="preview-scroll">
+                    <div class="device-frame is-wechat" id="device-frame">
+                      <div class="device-header" id="device-header">
+                        <p class="device-article-title" id="device-preview-title">排版实时预览</p>
+                        <p class="device-article-sub">
+                          <span>InkPress</span>
+                          <span aria-hidden="true">·</span>
+                          <span id="device-mode-hint">公众号长文预览</span>
+                        </p>
+                      </div>
+
+                      <!-- 画布组件列表 -->
+                      <div class="canvas-blocks" id="canvas-blocks" role="list"></div>
+
+                      <!-- 拖拽新建区 -->
+                      <div class="canvas-dropzone" id="canvas-dropzone">
+                        <span>从左侧拖入组件，或将右侧素材拖入此处新建图文块</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 选中块参数编辑器 -->
+                <aside class="inspector-pane" id="inspector-pane" aria-label="当前块参数编辑">
+                  <div class="inspector-header">
+                    <h3 class="inspector-title" id="inspector-title">参数编辑</h3>
+                    <button type="button" id="inspector-close-btn" class="icon-btn" title="收起参数面板" aria-label="收起参数面板">
+                      ×
+                    </button>
+                  </div>
+                  <div class="inspector-body" id="inspector-body">
+                    <div class="state-box">在画布中点击任意组件块，即可在此微调文案、色彩、序号与配图。</div>
+                  </div>
+                </aside>
+              </div>
+            </section>
+
+            <!-- 右栏：Eagle 式素材库 -->
+            <aside class="panel panel-right" id="right-panel" aria-label="素材库">
+              <div class="panel-header">
+                <h2 class="panel-title">素材库</h2>
+                <div class="panel-header-actions">
+                  <span class="panel-meta tabular-nums" id="asset-count-label">0 项</span>
+                  <label for="asset-upload-input" class="secondary-btn compact-btn upload-trigger" tabindex="0">
+                    上传素材
+                  </label>
+                  <input type="file" id="asset-upload-input" accept="image/*,.gif" multiple hidden />
+                </div>
+              </div>
+
+              <div class="asset-filters">
+                <div class="search-wrap">
+                  <input
+                    type="search"
+                    id="asset-search-input"
+                    class="text-input"
+                    placeholder="搜索素材名称…"
+                    aria-label="搜索素材"
+                  />
+                </div>
+                <div class="filter-row">
+                  <div class="segmented-control compact-seg" role="tablist" aria-label="素材类型筛选">
+                    <button type="button" class="seg-btn is-active" data-asset-type="" aria-selected="true">全部</button>
+                    <button type="button" class="seg-btn" data-asset-type="image" aria-selected="false">静态</button>
+                    <button type="button" class="seg-btn" data-asset-type="gif" aria-selected="false">动图</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="collection-list" id="collection-list" role="tablist" aria-label="素材集合"></div>
+              <div class="asset-filter-hint" id="asset-filter-hint" hidden>
+                <span id="asset-filter-hint-text">筛选中</span>
+                <button type="button" id="reset-filters-btn" class="link-btn">清除筛选</button>
+              </div>
+
+              <div class="asset-grid-wrap" id="asset-dropzone">
+                <div class="upload-overlay" id="upload-overlay" hidden>
+                  <span>松开鼠标立即上传到「我的上传」</span>
+                </div>
+                <div class="asset-grid" id="asset-grid" role="grid">
+                  <div class="state-box">正在加载素材库…</div>
+                </div>
+              </div>
+            </aside>
+            <div class="drawer-scrim" id="drawer-scrim" aria-hidden="true"></div>
+          </main>
+        </section>
+
+        <!-- ================================================================
+             导入抽屉（编辑器内全屏；内部 DOM 与 id 保持不变）
+             ================================================================ -->
+        <div id="import-drawer" class="import-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="import-drawer-title">
+          <div class="import-drawer-head">
+            <div>
+              <h2 class="panel-title" id="import-drawer-title">导入文本 · 一键排版</h2>
+              <p class="import-drawer-sub" id="import-drawer-sub">粘贴文章，选好版式，生成为新文稿或追加到当前文稿</p>
+            </div>
+            <button type="button" id="import-drawer-close" class="ghost-btn compact-btn" aria-label="关闭导入抽屉 (Esc)">关闭</button>
+          </div>
+          <div class="af-layout">
+            <aside class="panel af-editor-panel">
+              <div class="panel-header">
+                <h2 class="panel-title">纯文本输入与版式</h2>
+                <button type="button" id="af-fill-sample-btn" class="link-btn">填入示例文稿</button>
+              </div>
+
+              <div class="af-editor-scroll">
+                <div class="field-group">
+                  <label for="af-input">粘贴纯文本文章（首行标题 / # 或短行小标题 / &gt; 或「」引用）</label>
+                  <textarea
+                    id="af-input"
+                    class="textarea-input af-textarea"
+                    placeholder="在这里粘贴你的文章草稿…&#10;&#10;支持规则：&#10;• 首行自动识别为刊头标题&#10;• # / ## 或独立短行识别为章节小标题&#10;• > 开头或「」包裹的句子识别为金句引用&#10;• --- 自动转换为刊印细线分隔"
+                  ></textarea>
+                </div>
+
+                <div class="af-section">
+                  <div class="af-section-head">
+                    <span class="af-section-label">版式气质（8 套）</span>
+                    <div class="segmented-control compact-seg" role="tablist" aria-label="一键排版目标平台">
+                      <button type="button" id="af-mode-wechat" class="seg-btn is-active" data-af-mode="wechat" aria-selected="true">公众号</button>
+                      <button type="button" id="af-mode-xhs" class="seg-btn" data-af-mode="xhs" aria-selected="false">小红书</button>
+                    </div>
+                  </div>
+                  <div class="af-style-grid" id="af-style-grid" role="radiogroup" aria-label="选择排版版式"></div>
+                </div>
+
+                <div class="af-section">
+                  <span class="af-section-label">智能识别与点缀</span>
+                  <div class="af-options-grid">
+                    <label class="af-check">
+                      <input type="checkbox" id="af-opt-title" checked />
+                      <span>首行识别为刊头标题</span>
+                    </label>
+                    <label class="af-check">
+                      <input type="checkbox" id="af-opt-subheadings" checked />
+                      <span>自动识别小标题（# / 短行）</span>
+                    </label>
+                    <label class="af-check">
+                      <input type="checkbox" id="af-opt-quotes" checked />
+                      <span>自动识别引用金句（&gt; / 「」）</span>
+                    </label>
+                    <label class="af-check">
+                      <input type="checkbox" id="af-opt-signoff" checked />
+                      <span>自动插入分隔与刊尾落款</span>
+                    </label>
+                  </div>
+
+                  <div class="af-color-row">
+                    <label for="af-accent-color">主题强调色</label>
+                    <div class="color-field-row">
+                      <input type="color" id="af-accent-color" class="color-swatch-input" value="#5e8e3e" />
+                      <input type="text" id="af-accent-text" class="text-input tabular-nums" value="#5e8e3e" aria-label="主题强调色十六进制" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="af-editor-foot">
+                <button type="button" id="af-generate-btn" class="primary-btn af-generate-btn">一键生成排版</button>
+              </div>
+            </aside>
+
+            <section class="panel af-preview-panel" aria-label="一键排版实时预览">
+              <div class="canvas-toolbar">
+                <div class="canvas-meta">
+                  <span id="af-meta-style">留白编辑</span>
+                  <span aria-hidden="true">·</span>
+                  <span id="af-meta-counts" class="tabular-nums">0 块 · 0 字</span>
+                </div>
+                <div class="canvas-toolbar-actions">
+                  <label class="sr-only" for="af-density-select">阅读密度档位</label>
+                  <select id="af-density-select" class="select-control" aria-label="阅读密度档位" title="排版规范 v1.0 · 三级阅读密度">
+                    <option value="A">A · 高密理性</option>
+                    <option value="B" selected>B · 均衡叙事</option>
+                    <option value="C">C · 舒缓沉浸</option>
+                  </select>
+                  <label class="sr-only" for="af-whitespace-select">根容器留白</label>
+                  <select id="af-whitespace-select" class="select-control" aria-label="根容器留白" title="677px 根容器 · 留白档位">
+                    <option value="standard" selected>标准留白</option>
+                    <option value="immersive">高留白</option>
+                  </select>
+                  <label class="sr-only" for="af-skin-select">一键换肤</label>
+                  <select id="af-skin-select" class="select-control" aria-label="一键换肤（六语义色槽）" title="按六语义色槽整篇换肤">
+                    <option value="">一键换肤</option>
+                    <option value="warm">暖调人文</option>
+                    <option value="heal">自然疗愈</option>
+                    <option value="cold">冷调理性</option>
+                    <option value="edit">高反差编辑</option>
+                  </select>
+                  <button type="button" id="af-copy-btn" class="ghost-btn compact-btn" disabled hidden title="用这次排版替换当前文稿的全部内容（可撤销）">
+                    替换当前文稿
+                  </button>
+                  <button type="button" id="af-archive-btn" class="ghost-btn compact-btn" disabled title="把这次排版接在当前文稿末尾">
+                    追加到当前文稿
+                  </button>
+                  <button type="button" id="af-send-workbench-btn" class="primary-btn compact-btn" disabled title="另起一篇新文稿（原文一并保存，之后可换版式重排）">
+                    生成为新文稿
+                  </button>
+                </div>
+              </div>
+
+              <div class="preview-scroll">
+                <div class="device-frame is-wechat" id="af-device-frame">
+                  <div class="device-header">
+                    <p class="device-article-title" id="af-preview-title">一键排版预览</p>
+                    <p class="device-article-sub">
+                      <span>InkPress</span>
+                      <span aria-hidden="true">·</span>
+                      <span id="af-preview-hint">公众号长文预览</span>
+                    </p>
+                  </div>
+                  <div id="af-preview-blocks">
+                    <div class="state-box">在左侧粘贴文章文本并点击「一键生成排版」，即刻预览成稿效果。</div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 文稿标题下拉菜单（body 级，避免被面板裁切） -->
+    <div class="doc-menu" id="doc-menu" hidden role="menu" aria-label="文稿操作">
+      <button type="button" role="menuitem" id="doc-menu-rename">重命名</button>
+      <button type="button" role="menuitem" id="doc-menu-new">新建空白文稿</button>
+      <button type="button" role="menuitem" id="doc-menu-duplicate">另存为副本</button>
+      <button type="button" role="menuitem" id="doc-menu-history" disabled title="历史版本将在 B4 提供">历史版本（即将上线）</button>
+    </div>
+
+    <!-- 界面主题切换弹层（body 级，避免被顶栏裁切） -->
+    <div class="ui-theme-menu" id="ui-theme-menu" hidden role="menu" aria-label="切换界面主题"></div>
+
+    <!-- 素材大图预览与元信息编辑弹窗 -->
+    <div class="modal-backdrop" id="asset-modal" hidden role="dialog" aria-modal="true" aria-labelledby="asset-modal-title">
+      <div class="modal-card modal-large">
+        <div class="modal-header">
+          <h3 class="modal-title" id="asset-modal-title">素材详情</h3>
+          <button type="button" class="icon-btn" id="asset-modal-close" aria-label="关闭弹窗">×</button>
+        </div>
+        <div class="asset-modal-body">
+          <div class="asset-stage" id="asset-modal-stage">
+            <img id="asset-modal-img" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="" hidden />
+            <div class="asset-stage-bar">
+              <button type="button" id="toggle-checkerboard-btn" class="ghost-btn compact-btn">切换透明棋盘底</button>
+              <span id="asset-modal-meta" class="meta-line tabular-nums"></span>
+            </div>
+          </div>
+          <form class="asset-edit-form" id="asset-edit-form">
+            <div class="field-group">
+              <label for="asset-edit-name">素材名称</label>
+              <input type="text" id="asset-edit-name" class="text-input" required />
+            </div>
+            <div class="field-group">
+              <label for="asset-edit-collection">归属集合</label>
+              <select id="asset-edit-collection" class="text-input"></select>
+            </div>
+            <div class="field-group">
+              <label for="asset-edit-tags">标签（逗号分隔）</label>
+              <input type="text" id="asset-edit-tags" class="text-input" placeholder="例如：章节, 透明底, 鼠尾草" />
+            </div>
+            <div class="asset-modal-actions">
+              <button type="button" id="asset-insert-from-modal-btn" class="secondary-btn">插入画布</button>
+              <button type="submit" class="primary-btn">保存信息</button>
+            </div>
+            <div class="asset-modal-danger">
+              <button type="button" id="asset-delete-btn" class="ghost-btn danger-text">删除此素材</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- 上传配置弹窗 -->
+    <div class="modal-backdrop" id="upload-modal" hidden role="dialog" aria-modal="true" aria-labelledby="upload-modal-title">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h3 class="modal-title" id="upload-modal-title">上传素材</h3>
+          <button type="button" class="icon-btn" id="upload-modal-close" aria-label="关闭弹窗">×</button>
+        </div>
+        <form id="upload-modal-form" class="modal-form">
+          <p class="modal-desc" id="upload-file-summary">已选择 0 个文件</p>
+          <p class="modal-desc upload-note">上传的素材统一归入「我的上传」集合，可在详情中改名或移动集合。</p>
+          <div class="modal-footer">
+            <button type="button" id="upload-cancel-btn" class="ghost-btn">取消</button>
+            <button type="submit" id="upload-confirm-btn" class="primary-btn">开始上传</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- 存入存档 / 重命名弹窗 -->
+    <div class="modal-backdrop" id="archive-title-modal" hidden role="dialog" aria-modal="true" aria-labelledby="archive-title-modal-heading">
+      <div class="modal-card modal-compact">
+        <div class="modal-header">
+          <h3 class="modal-title" id="archive-title-modal-heading">存入文章存档</h3>
+          <button type="button" class="icon-btn" id="archive-title-modal-close" aria-label="关闭弹窗">×</button>
+        </div>
+        <form id="archive-title-modal-form" class="modal-form">
+          <div class="field-group">
+            <label for="archive-title-input">文稿标题</label>
+            <input type="text" id="archive-title-input" class="text-input" placeholder="请输入文稿名称…" required />
+          </div>
+          <div class="modal-footer">
+            <button type="button" id="archive-title-cancel-btn" class="ghost-btn">取消</button>
+            <button type="submit" id="archive-title-submit-btn" class="primary-btn">确认保存</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- 通用二次确认弹窗 -->
+    <div class="modal-backdrop" id="confirm-modal" hidden role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+      <div class="modal-card modal-compact">
+        <div class="modal-header">
+          <h3 class="modal-title" id="confirm-modal-title">确认操作</h3>
+          <button type="button" class="icon-btn" id="confirm-modal-close" aria-label="关闭弹窗">×</button>
+        </div>
+        <p class="modal-desc" id="confirm-modal-message"></p>
+        <div class="modal-footer">
+          <button type="button" id="confirm-cancel-btn" class="ghost-btn">取消</button>
+          <button type="button" id="confirm-ok-btn" class="danger-btn">确认</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 模板画廊 -->
+    <div class="modal-backdrop" id="template-gallery" hidden role="dialog" aria-modal="true" aria-labelledby="template-gallery-title">
+      <div class="modal-card tpl-gallery-card">
+        <div class="modal-header">
+          <h3 class="modal-title" id="template-gallery-title">模板画廊</h3>
+          <button type="button" class="icon-btn" id="template-gallery-close" aria-label="关闭模板画廊">×</button>
+        </div>
+        <div class="tpl-gallery-body">
+          <div class="tpl-gallery-filters" id="tpl-gallery-filters" role="tablist" aria-label="模板气质筛选"></div>
+          <div class="tpl-gallery-grid" id="tpl-gallery-grid"></div>
+          <div class="tpl-gallery-preview" id="tpl-gallery-preview" hidden>
+            <div class="tpl-preview-head">
+              <button type="button" class="ghost-btn compact-btn" id="tpl-preview-back">← 返回画廊</button>
+              <span class="tpl-preview-name" id="tpl-preview-name"></span>
+              <button type="button" class="primary-btn compact-btn" id="tpl-gallery-apply">套用此模板</button>
+            </div>
+            <div class="tpl-preview-scroll" id="tpl-preview-blocks"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 体检与真机快捷面板（复刻 Grove 雷达配对毛玻璃弹窗） -->
+    <div class="modal-backdrop" id="home-monitor-modal" hidden role="dialog" aria-modal="true" aria-labelledby="home-monitor-modal-title">
+      <div class="modal-card bento-glass-modal">
+        <div class="modal-header">
+          <div>
+            <h3 class="modal-title" id="home-monitor-modal-title">发布体检与 375px 真机预览</h3>
+            <p class="bento-modal-sub" id="home-monitor-doc-name">选择一项操作检查当前文稿并验证阅读体验</p>
+          </div>
+          <button type="button" class="icon-btn" id="home-monitor-close" aria-label="关闭弹窗">×</button>
+        </div>
+        <div class="bento-monitor-list">
+          <div class="bento-monitor-row">
+            <div>
+              <div class="bento-monitor-name">发布前体检</div>
+              <div class="bento-monitor-desc">核查对比度、外链图片、脚本标签与公众号兼容性</div>
+            </div>
+            <button type="button" class="bento-lime-btn" id="home-monitor-run-lint">立即体检</button>
+          </div>
+          <div class="bento-monitor-row">
+            <div>
+              <div class="bento-monitor-name">局域网手机预览</div>
+              <div class="bento-monitor-desc">启动只读预览服务，同局域网手机实时查看 375px 效果</div>
+            </div>
+            <button type="button" class="bento-lime-btn" id="home-monitor-open-preview">获取地址</button>
+          </div>
+          <div class="bento-monitor-row">
+            <div>
+              <div class="bento-monitor-name">一键复制内嵌富文本</div>
+              <div class="bento-monitor-desc">自动转码内嵌图片，可直接粘贴到公众号编辑器</div>
+            </div>
+            <button type="button" class="bento-lime-btn" id="home-monitor-copy-doc">复制全文</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 近 6 个月趋势弹窗（复刻 Grove History 视图：点阵快照卡 + 细线折线图） -->
+    <div class="modal-backdrop" id="home-history-modal" hidden role="dialog" aria-modal="true" aria-labelledby="home-history-title">
+      <div class="modal-card bento-history-modal">
+        <div class="modal-header">
+          <div>
+            <h3 class="modal-title" id="home-history-title">近 6 个月创作趋势</h3>
+            <p class="bento-modal-sub">点按月份切换快照与趋势</p>
+          </div>
+          <button type="button" class="icon-btn" id="home-history-close" aria-label="关闭趋势弹窗">×</button>
+        </div>
+        <div class="bento-history-body">
+          <div class="bento-history-summary">
+            <div class="bento-history-stat">
+              <span class="hist-stat-label">所选月份</span>
+              <span class="hist-stat-val tabular-nums" id="hist-selected-month">—</span>
+            </div>
+            <div class="bento-history-stat">
+              <span class="hist-stat-label">当月发文</span>
+              <span class="hist-stat-val tabular-nums" id="hist-month-docs">0 篇</span>
+            </div>
+            <div class="bento-history-stat">
+              <span class="hist-stat-label">较上月变化</span>
+              <span class="hist-stat-val tabular-nums" id="hist-month-delta">—</span>
+            </div>
+          </div>
+
+          <div class="bento-history-split">
+            <div class="bento-history-snapshot">
+              <span class="hist-snap-eyebrow tabular-nums" id="hist-snap-eyebrow">月度快照</span>
+              <div class="dot-matrix-host is-dark-dots" id="home-history-dot" aria-label="月度快照指标"></div>
+              <div class="hist-snap-title" id="hist-snap-title">创作指数</div>
+              <div class="hist-snap-sub tabular-nums" id="hist-snap-sub">0 字 · 0 块</div>
+            </div>
+
+            <div class="bento-history-chart-card">
+              <div class="hist-chart-head">
+                <span class="hist-chart-title">六个月走势</span>
+                <select id="home-history-metric-select" class="select-control" aria-label="选择趋势指标">
+                  <option value="activityScore">创作指数</option>
+                  <option value="wordCount">月度字数</option>
+                  <option value="docCount">发文篇数</option>
+                  <option value="blockCount">组件块数</option>
+                </select>
+              </div>
+              <div class="hist-chart-svg-wrap" id="home-history-chart"></div>
+              <div class="hist-chart-months" id="home-history-months" role="tablist" aria-label="选择月份"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 手机预览说明 -->
+    <div class="modal-backdrop" id="preview-modal" hidden role="dialog" aria-modal="true" aria-labelledby="preview-modal-title">
+      <div class="modal-card modal-compact">
+        <div class="modal-header">
+          <h3 class="modal-title" id="preview-modal-title">手机预览</h3>
+          <button type="button" class="icon-btn" id="preview-modal-close" aria-label="关闭弹窗">×</button>
+        </div>
+        <div class="modal-form">
+          <p class="modal-desc preview-modal-desc">在工作台目录另起一个只读预览服务，用同一局域网内的手机打开链接即可看真机效果。</p>
+          <div class="field-group">
+            <label>启动命令</label>
+            <code class="preview-cmd" id="preview-modal-command">node app/preview-server.mjs --lan</code>
+          </div>
+          <div class="field-group">
+            <label>当前文稿预览链接</label>
+            <code class="preview-cmd" id="preview-modal-url">还没有文稿</code>
+          </div>
+          <div class="modal-footer">
+            <button type="button" id="preview-copy-cmd" class="secondary-btn">复制启动命令</button>
+            <button type="button" id="preview-modal-close-btn" class="primary-btn">知道了</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ⌘K 命令面板 -->
+    <div class="cmdk-backdrop" id="command-palette" hidden>
+      <div class="cmdk-dialog" role="dialog" aria-modal="true" aria-labelledby="cmdk-title">
+        <h2 class="sr-only" id="cmdk-title">搜索与命令</h2>
+        <div class="cmdk-input-row">
+          <svg class="cmdk-search-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="20" y1="20" x2="16.2" y2="16.2" />
+          </svg>
+          <span class="cmdk-glyph" aria-hidden="true">⌘K</span>
+          <input
+            id="cmdk-input"
+            class="cmdk-input"
+            type="text"
+            placeholder="搜索文稿、组件、模板或命令…"
+            autocomplete="off"
+            spellcheck="false"
+            aria-controls="cmdk-results"
+            aria-autocomplete="list"
+          />
+          <button type="button" class="cmdk-close" id="cmdk-close" aria-label="关闭命令面板">Esc</button>
+        </div>
+        <div class="cmdk-results" id="cmdk-results" role="listbox" aria-label="搜索结果"></div>
+        <div class="cmdk-foot">
+          <span class="cmdk-foot-keys">↑↓ 选择 · ↵ 确认 · Esc 关闭</span>
+          <span id="cmdk-count" class="tabular-nums">0 条</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 快捷键帮助提示面板 -->
+    <section class="shortcuts-panel" id="shortcuts-panel" hidden role="region" aria-label="键盘快捷键说明">
+      <div class="shortcuts-panel-head">
+        <h3 class="shortcuts-panel-title">键盘快捷键</h3>
+        <button type="button" class="icon-btn" id="shortcuts-close-btn" aria-label="关闭快捷键面板">×</button>
+      </div>
+      <ul class="shortcuts-list">
+        <li class="shortcut-row">
+          <div class="shortcut-info">
+            <span class="shortcut-name">立即保存当前文稿</span>
+            <span class="shortcut-note">平时修改后每 2 秒自动保存到当前文稿</span>
+          </div>
+          <span class="shortcut-keys"><kbd>Ctrl</kbd><span aria-hidden="true">+</span><kbd>S</kbd></span>
+        </li>
+        <li class="shortcut-row">
+          <div class="shortcut-info">
+            <span class="shortcut-name">撤销 / 重做</span>
+            <span class="shortcut-note">支持组件增删、排序、调参与清空恢复</span>
+          </div>
+          <span class="shortcut-keys"><kbd>Ctrl</kbd><span aria-hidden="true">+</span><kbd>Z</kbd><span aria-hidden="true">/</span><kbd>Shift</kbd><span aria-hidden="true">+</span><kbd>Z</kbd></span>
+        </li>
+        <li class="shortcut-row">
+          <div class="shortcut-info">
+            <span class="shortcut-name">一键复制全文</span>
+            <span class="shortcut-note">未选中局部文字时直接复制内嵌图富文本</span>
+          </div>
+          <span class="shortcut-keys"><kbd>Ctrl</kbd><span aria-hidden="true">+</span><kbd>C</kbd></span>
+        </li>
+        <li class="shortcut-row">
+          <div class="shortcut-info">
+            <span class="shortcut-name">搜索与命令</span>
+            <span class="shortcut-note">搜文稿、组件、模板，或执行常用动作</span>
+          </div>
+          <span class="shortcut-keys"><kbd>Ctrl</kbd><span aria-hidden="true">+</span><kbd>K</kbd></span>
+        </li>
+        <li class="shortcut-row">
+          <div class="shortcut-info">
+            <span class="shortcut-name">原位改字</span>
+            <span class="shortcut-note">双击画布上的文字直接修改；Enter 确定（多行用 Ctrl+Enter），Esc 放弃</span>
+          </div>
+          <span class="shortcut-keys"><kbd>双击</kbd></span>
+        </li>
+        <li class="shortcut-row">
+          <div class="shortcut-info">
+            <span class="shortcut-name">切换画布焦点</span>
+            <span class="shortcut-note">在排版画布各组件块之间上下跳转</span>
+          </div>
+          <span class="shortcut-keys"><kbd>↑</kbd><kbd>↓</kbd></span>
+        </li>
+        <li class="shortcut-row">
+          <div class="shortcut-info">
+            <span class="shortcut-name">关闭弹窗 / 面板</span>
+            <span class="shortcut-note">收起导入抽屉、素材详情、上传窗口或本提示面板</span>
+          </div>
+          <span class="shortcut-keys"><kbd>Esc</kbd></span>
+        </li>
+        <li class="shortcut-row">
+          <div class="shortcut-info">
+            <span class="shortcut-name">显示或收起快捷键</span>
+            <span class="shortcut-note">非输入焦点下按问号键快速切换</span>
+          </div>
+          <span class="shortcut-keys"><kbd>?</kbd></span>
+        </li>
+      </ul>
+      <p class="shortcuts-foot-tip">macOS 用户可使用 Command (⌘) 替代 Ctrl 组合键</p>
+    </section>
+
+    <!-- 全局 Toast 容器 -->
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+    <script type="module" src="./app.js?v=20261128b4"></script>
+  </body>
+</html>
